@@ -1,0 +1,178 @@
+﻿자료 ID	조직 ID	조직	역할	원본 파일	원본 위치
+data_org_system_owners	org_team_f299d99ab328	주거복지지원팀	㈜LH주거복지정보 상담시스템 운영 및 관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 주거복지계획처 › 주거복지지원팀, 항목 8, PDF 31쪽
+data_org_system_owners	org_team_d52eee944ccd	주거복지시스템팀	주거복지시스템 운영 및 성능개선 관련 IT기획운영처 협의 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 주거복지계획처 › 주거복지시스템팀, 항목 3, PDF 31쪽
+data_org_system_owners	org_team_693301598289	건설임대제도팀	공공임대주택 대기자 통합시스템 구축 총괄(국정과제 수탁사업)	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 건설임대사업처 › 건설임대제도팀, 항목 6, PDF 33쪽
+data_org_system_owners	org_team_693301598289	건설임대제도팀	공공임대주택 대기자 통합시스템 운영 총괄(국정과제 수탁사업)	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 건설임대사업처 › 건설임대제도팀, 항목 7, PDF 33~34쪽
+data_org_system_owners	org_team_ade660de9e5a	건설임대운영1팀	제1호 임대주택 운영 관련 정보시스템 운영 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 건설임대사업처 › 건설임대운영1팀, 항목 7, PDF 34쪽
+data_org_system_owners	org_team_a97062d2cabb	건설임대운영2팀	임대상가 공급‧운영‧관리 관련 정보시스템 운영 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 건설임대사업처 › 건설임대운영2팀, 항목 8, PDF 36쪽
+data_org_system_owners	org_team_a97062d2cabb	건설임대운영2팀	렌트홈 시스템 구축 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 건설임대사업처 › 건설임대운영2팀, 항목 11, PDF 36쪽
+data_org_system_owners	org_team_89b8d9c07adb	주택단지관리팀	임대주택 주택관리 및 서비스 관련 정보시스템 운영 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 건설임대사업처 › 주택단지관리팀, 항목 20, PDF 37쪽
+data_org_system_owners	plan	주택매입계획팀	매입(약정) 관련 정보시스템 운영 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 매입임대사업처 › 주택매입계획팀, 항목 5, PDF 38쪽
+data_org_system_owners	org_team_d2f28afeaebf	전세임대공급운영팀	전세임대포털 및 챗봇 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 매입임대사업처 › 전세임대공급운영팀, 항목 7, PDF 41쪽
+data_org_system_owners	org_team_8534794fc6e9	임대자산보수1팀	유지보수공사 일위대가 전산시스템(COTIS) 구축, 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 임대자산관리처 › 임대자산보수1팀, 항목 9, PDF 44쪽
+data_org_system_owners	org_team_8534794fc6e9	임대자산보수1팀	COTIS 유지관리시스템 지원	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 임대자산관리처 › 임대자산보수1팀, 항목 10, PDF 45쪽
+data_org_system_owners	org_team_9508a27c463b	중앙공동주택관리지원센터	전자투표 시스템 구축․운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 공동주택관리지원센터 › 중앙공동주택관리지원센터, 항목 10, PDF 47쪽
+data_org_system_owners	org_team_a77af6c35c69	중앙공동주택관리분쟁조정위원회 사무국	중앙분쟁조정시스템 구축․운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 공동주택관리지원센터 › 중앙공동주택관리분쟁조정위원회사무국, 항목 2, PDF 47쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	LH 도시 디지털 트윈 플랫폼 구축, 갱신 및 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 21, PDF 50쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	후보지분석시스템 구축 및 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 22, PDF 50쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	공간정보 포털 구축 및 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 23, PDF 51쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	기업입지지원시스템 구축 및 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 24, PDF 51쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	주택사업정보시스템 구축 및 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 25, PDF 51쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	토지사업정보시스템 구축 및 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 26, PDF 51쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	국유지분석관리시스템 구축 및 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 27, PDF 51쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	공간빅데이터 및 모바일 플랫폼 구축 및 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 28, PDF 51쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	산업단지분석시스템 구축 및 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 31, PDF 51쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	도시재생지원시스템 구축 및 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 32, PDF 51쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	자산관리정보시스템 구축 및 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 33, PDF 51쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	공간정보시스템 통합운영 환경 구축 및 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 34, PDF 51쪽
+data_org_system_owners	org_team_60b74853e642	스마트시티사업팀	스마트시티 빅데이터 플랫폼 기획․개발․운영․관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 스마트시티사업팀, 항목 37, PDF 51쪽
+data_org_system_owners	org_team_0661b6004096	신도시계획팀	3기 신도시 종합홍보포털 개선, 운영관리 및 (인터넷)홍보관 개설, 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 신도시사업1처 › 신도시계획팀, 항목 7, PDF 52쪽
+data_org_system_owners	org_team_0d50c7dd22e4	환경영향평가팀	자연환경관리시스템 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 선교통환경처 › 환경영향평가팀, 항목 6, PDF 60쪽
+data_org_system_owners	org_team_34699b6d278f	주택사업관리팀	주택사업 IT 시스템 개선 및 빅데이터 관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제3절 공공주택본부 › 주거혁신처 › 주택사업관리팀, 항목 7, PDF 73쪽
+data_org_system_owners	org_team_300010132f25	설계검증3팀	전자자원「3M」관리시스템 구축․운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제3절 공공주택본부 › 설계검증처 › 설계검증3팀, 항목 20, PDF 77쪽
+data_org_system_owners	org_team_7658f81fdc1b	전기계획팀	승강기 플랫폼 개발·유지·운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제3절 공공주택본부 › 공공주택전기처 › 전기계획팀, 항목 11, PDF 93쪽
+data_org_system_owners	org_team_7658f81fdc1b	전기계획팀	소방 화재안전 플랫폼 개발 및 구축	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제3절 공공주택본부 › 공공주택전기처 › 전기계획팀, 항목 12, PDF 93쪽
+data_org_system_owners	org_team_38103dcd8861	전기사업팀	에너지․소방 등 정보화 시스템 개발·운영·관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제3절 공공주택본부 › 공공주택전기처 › 전기사업팀, 항목 5, PDF 93쪽
+data_org_system_owners	org_team_38103dcd8861	전기사업팀	플랫폼을 활용한 건설·매입임대 시설관리 혁신 업무	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제3절 공공주택본부 › 공공주택전기처 › 전기사업팀, 항목 13, PDF 94쪽
+data_org_system_owners	org_team_b9c52c807b30	통신사업팀	전기 소방분야 정보화 시스템 개발·운영·관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제3절 공공주택본부 › 공공주택전기처 › 통신사업팀, 항목 11, PDF 95쪽
+data_org_system_owners	org_team_23d70834c41e	안전기획팀	｢시설물안전법｣에 따른 시설물통합정보시스템(FMS)관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 안전기획처 › 안전기획팀, 항목 9, PDF 141쪽
+data_org_system_owners	org_team_23d70834c41e	안전기획팀	｢지하안전법｣에 따른 지하안전정보시스템(JIS)관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 안전기획처 › 안전기획팀, 항목 10, PDF 141쪽
+data_org_system_owners	org_team_7f66bf97cab9	자산안전팀	안전365 시스템 운영 및 기준 수립	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 안전기획처 › 자산안전팀, 항목 5, PDF 143쪽
+data_org_system_owners	org_team_90ea4dab96a2	건설관리팀	건설기술분야 기타 정보시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 건설관리처 › 건설관리팀, 항목 15, PDF 145쪽
+data_org_system_owners	org_team_154f0ebcb1bd	공정하도급관리팀	전자적 대금지급시스템 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 건설관리처 › 공정하도급관리팀, 항목 7, PDF 146쪽
+data_org_system_owners	org_team_154f0ebcb1bd	공정하도급관리팀	건설근로자 전자카드 근무관리시스템 운영 관리업무	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 건설관리처 › 공정하도급관리팀, 항목 10, PDF 147쪽
+data_org_system_owners	org_team_052e27aa6cac	단지원가심의팀	지역설계변경심의 결과분석 및 설계오류 검증시스템 구축	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 스마트단지기술처 › 단지원가심의팀, 항목 4, PDF 161쪽
+data_org_system_owners	org_team_4c883335a7fd	주택설비기준팀	중소기업기술마켓 플랫폼 및 LH 기술혁신파트너몰(LH 중 소기업 성장신기술) 운영 관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 스마트주택기술처 › 주택설비기준팀, 항목 18, PDF 166쪽
+data_org_system_owners	org_team_9c8329597771	IT운영계획팀	정보화사업관리시스템 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › IT운영계획팀, 항목 11, PDF 178쪽
+data_org_system_owners	org_team_9c8329597771	IT운영계획팀	IT 아웃소싱(정보시스템) 총괄 운영관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › IT운영계획팀, 항목 12, PDF 178쪽
+data_org_system_owners	org_team_9c8329597771	IT운영계획팀	IT표준(아키텍처) 관리 및 관련시스템 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › IT운영계획팀, 항목 13, PDF 178쪽
+data_org_system_owners	org_team_b0e2433d0e39	IT인프라팀	재해복구시스템 및 백업시스템의 정책 수립, 구축 및 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › IT인프라팀, 항목 4, PDF 179쪽
+data_org_system_owners	org_team_b0e2433d0e39	IT인프라팀	ICT 자산관리시스템 구축 및 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › IT인프라팀, 항목 9, PDF 179쪽
+data_org_system_owners	org_team_b0e2433d0e39	IT인프라팀	LH 포털(그룹웨어, 메신저, 메일) 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › IT인프라팀, 항목 10, PDF 179쪽
+data_org_system_owners	org_team_b0e2433d0e39	IT인프라팀	LH 모피스 등 모바일 내부행정업무시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › IT인프라팀, 항목 11, PDF 179쪽
+data_org_system_owners	org_team_b0e2433d0e39	IT인프라팀	전사 홈페이지 총괄 관리 및 통합 플랫폼 구축	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › IT인프라팀, 항목 12, PDF 179쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	인사정보시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 1, PDF 179쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	재무관리시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 2, PDF 179~180쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	경영지원시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 3, PDF 180쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	전자조달(e-Bid)시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 4, PDF 180쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	사업관리시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 5, PDF 180쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	보상관련 시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 6, PDF 180쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	감정평가업자 선정시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 7, PDF 180쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	지적확정측량업체 선정시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 8, PDF 180쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	국토관리시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 9, PDF 180쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	주거복지시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 10, PDF 180~181쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	판매시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 11, PDF 181쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	사전청약시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 12, PDF 181쪽
+data_org_system_owners	org_team_12f580c6400a	시스템운영팀	지식관리·성과관리·승진평가시스템 운영 및 성능 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › 시스템운영팀, 항목 14, PDF 181쪽
+data_org_system_owners	org_team_4074277289b4	법무팀	법규정보시스템 유지 관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 법무처 › 법무팀, 항목 5, PDF 182쪽
+data_org_system_owners	org_team_dfad7afb7e17	정보보안2팀	보안성 강화를 위한 정보보호시스템 도입 및 개선·운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 정보보안처 › 정보보안2팀, 항목 6, PDF 184쪽
+data_org_system_owners	org_team_61f8a424518e	성과관리1팀	성과관리정보시스템(BSC, MBO 등) 구축 및 운용	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제7절 사장직속 › 경영성과관리실 › 성과관리1팀, 항목 8, PDF 188쪽
+data_org_system_owners	org_team_39a8a8489f5c	책임경영팀	내부통제 시스템 운영 및 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 기획조정실 › 책임경영팀, 항목 10, PDF 193쪽
+data_org_system_owners	org_team_39a8a8489f5c	책임경영팀	임직원 행동강령 등 윤리경영 지침 운용 및 시스템 관리·개발	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 기획조정실 › 책임경영팀, 항목 15, PDF 193쪽
+data_org_system_owners	org_team_244d2881cfdf	사업심의1·2팀	신규사업분석시스템 개발 및 고도화	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 사업관리실 › 사업심의1․2팀, 항목 3, PDF 194쪽
+data_org_system_owners	org_team_244d2881cfdf	사업심의1·2팀	사업리스크 대응시스템 운영 및 관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 사업관리실 › 사업심의1․2팀, 항목 3, PDF 194쪽
+data_org_system_owners	org_team_3b1ec53540a1	재무계획팀	사업관리시스템(PMS) 운영 관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 사업관리실 › 재무계획팀, 항목 10, PDF 196쪽
+data_org_system_owners	org_team_3695d039530b	자금기획팀	재무위험관리시스템(FRM) 운영·관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 재무처 › 자금기획팀, 항목 2, PDF 196쪽
+data_org_system_owners	org_ai_innovation_team	AI혁신팀	AI 업무 관련 시스템 운영․유지관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › AI혁신처 › AI혁신팀, 항목 2, PDF 198쪽
+data_org_system_owners	org_team_b9a8b01a43b3	토지마케팅팀	토지 공급 관련 전산시스템 운영지원	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 판매기획처 › 토지마케팅팀, 항목 7, PDF 200쪽
+data_org_system_owners	org_team_7ce84355431b	주택마케팅1팀	공공분양주택 등 주택공급 관련 전산시스템 효율화 및 운 영지원	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 판매기획처 › 주택마케팅1팀, 항목 9, PDF 201쪽
+data_org_system_owners	org_0037243	안전혁신단	｢시설물안전법｣에 따른 시설물통합정보시스템(FMS)관리 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 안전혁신단, 항목 10, PDF 204쪽
+data_org_system_owners	org_0037243	안전혁신단	｢지하안전법｣에 따른 지하안전정보시스템(JIS)관리 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 안전혁신단, 항목 11, PDF 204쪽
+data_org_system_owners	org_team_a181e3222746	인재계획팀	e-HRD 시스템 관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제11절 LH인재개발원 › 인재계획팀, 항목 6, PDF 207쪽
+data_org_performance_owners	org_team_3cbda62f3027	주거복지계획팀	정부경영평가 ‘주거복지사업’ 지표관리․수정․개선 등 총괄대응 및 비계량 지표주관	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 주거복지계획처 › 주거복지계획팀, 항목 6, PDF 29쪽
+data_org_performance_owners	plan	주택매입계획팀	정부경영평가 ‘주거취약계층 지원노력’ 지표관리 및 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 매입임대사업처 › 주택매입계획팀, 항목 9, PDF 38쪽
+data_org_performance_owners	org_team_d1dd603d055d	임대자산계획팀	정부경영평가 ‘유지보수서비스 개선노력’ 지표 관리 및 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 임대자산관리처 › 임대자산계획팀, 항목 12, PDF 42쪽
+data_org_performance_owners	org_team_87433eed905a	도시사업관리팀	정부경영평가 ‘도시조성사업’ 지표관리·수정·개선 등 총괄 대응 및 비계량 지표주관	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 도시사업관리팀, 항목 8, PDF 52쪽
+data_org_performance_owners	org_team_87433eed905a	도시사업관리팀	정부경영평가 ‘안정적 택지조성 노력’ 지표관리 및 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 스마트도시계획처 › 도시사업관리팀, 항목 9, PDF 52쪽
+data_org_performance_owners	org_team_895022c523d7	스마트서비스설계팀	정부경영평가 ‘스마트시티 고도화 노력’ 지표 관리 및 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제2절 국토도시본부 › 도시기반처 › 스마트서비스설계팀, 항목 3, PDF 64쪽
+data_org_performance_owners	org_team_34699b6d278f	주택사업관리팀	정부경영평가 ‘공공주택사업’ 지표관리·수정·개선 등 총괄 대응 및 비계량지표주관	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제3절 공공주택본부 › 주거혁신처 › 주택사업관리팀, 항목 5, PDF 73쪽
+data_org_performance_owners	org_team_02af64f56e74	지역사업관리팀	정부경영평가 ‘도시조성사업(본부소관 분야)’ 지표관리·수 정·개선 등 총괄대응 및 비계량 지표주관	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제4절 지역균형본부 › 지역균형계획처 › 지역사업관리팀, 항목 14, PDF 104쪽
+data_org_performance_owners	org_team_02af64f56e74	지역사업관리팀	정부경영평가 ‘지역균형발전 지원노력’ 지표 중 ‘균형발전 노력’ 관리 및 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제4절 지역균형본부 › 지역균형계획처 › 지역사업관리팀, 항목 22, PDF 105쪽
+data_org_performance_owners	org_team_4b74499a8044	도시정비팀	정부경영평가 ‘지역균형발전 지원노력’ 지표 중 ‘균형발전 노력’ 관리 및 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제4절 지역균형본부 › 도시정비사업처 › 도시정비팀, 항목 15, PDF 117쪽
+data_org_performance_owners	org_team_23d70834c41e	안전기획팀	정부경영평가 ‘안전 및 재난관리’ 지표관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 안전기획처 › 안전기획팀, 항목 2, PDF 141쪽
+data_org_performance_owners	org_team_23d70834c41e	안전기획팀	정부경영평가 ‘건설안전 및 재난관리노력(재해율 감소성 과)’ 지표관리·수정·개선 등	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 안전기획처 › 안전기획팀, 항목 3, PDF 141쪽
+data_org_performance_owners	org_team_300c9bed825d	건설안전팀	내부평가 안전신뢰 지표 관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 안전기획처 › 건설안전팀, 항목 2, PDF 141쪽
+data_org_performance_owners	org_team_4ed9809e7c77	재난관리팀	정부경영평가 ‘건설안전 및 재난관리노력(재난관리강화)’ 지표관리 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 안전기획처 › 재난관리팀, 항목 1, PDF 143쪽
+data_org_performance_owners	org_team_90ea4dab96a2	건설관리팀	정부경영평가 ‘건설산업 생태계 지원사업’ 지표관리·수정· 개선 등 총괄대응 및 비계량 지표주관	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 건설관리처 › 건설관리팀, 항목 3, PDF 144쪽
+data_org_performance_owners	org_team_2c6d1e70e4ce	준공품질관리팀	정부경영평가 ‘건설품질 관리노력’ 지표 관리 및 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 주택품질안전처 › 준공품질관리팀, 항목 22, PDF 156쪽
+data_org_performance_owners	org_team_fa7b2991740f	주택성능개선팀	정부경영평가 ‘제로에너지주택 에너지절감성과’ 지표 관리 및 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 스마트주택기술처 › 주택성능개선팀, 항목 25, PDF 165쪽
+data_org_performance_owners	org_team_4c883335a7fd	주택설비기준팀	정부경영평가 ‘창업 및 경제활성화’ 지표의 비계량 지표주관 및 총괄대응	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 스마트주택기술처 › 주택설비기준팀, 항목 11, PDF 166쪽
+data_org_performance_owners	org_team_a45c3a39bd0d	총무팀	정부경영평가 지표관리 : ‘상생·협력 및 지역발전’ 지표의 온누리상품권 구매실적(계량)	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 총무처 › 총무팀, 항목 18, PDF 171쪽
+data_org_performance_owners	org_team_9d31e63ea077	조직팀	정부경영평가 ‘조직 및 인적자원관리’ 지표의 비계량 지 표주관 및 총괄대응	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 총무처 › 조직팀, 항목 6, PDF 172쪽
+data_org_performance_owners	org_team_f935d9911d9c	고객만족팀	정부경영평가 지표관리: 고객만족도 및 국민인식도(계량)	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 총무처 › 고객만족팀, 항목 16, PDF 172쪽
+data_org_performance_owners	org_team_f935d9911d9c	고객만족팀	정부경영평가 ‘상생·협력 및 지역발전’ 지표의 비계량 지 표주관 및 총괄대응	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 총무처 › 고객만족팀, 항목 22, PDF 173쪽
+data_org_performance_owners	org_team_f56f1fb8aaf2	사옥관리팀	정부경영평가 지표관리 : 용역근로자 보호지침 준수, 온 실가스 감축 및 에너지 절약 실적(계량)	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 총무처 › 사옥관리팀, 항목 14, PDF 174쪽
+data_org_performance_owners	org_team_f8e3328a9b88	인사1팀	정부경영평가 ‘일․가정 양립’ 지표 총괄대응 및 지표주관	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 인사처 › 인사1팀, 항목 8, PDF 174쪽
+data_org_performance_owners	org_team_f8e3328a9b88	인사1팀	정부경영평가 ‘청년미취업자 고용 실적’ 지표관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 인사처 › 인사1팀, 항목 9, PDF 174쪽
+data_org_performance_owners	org_team_853d96c9e0b2	보수팀	정부경영평가 ‘보수 및 복리후생(직무중심 보수체계 부분)’ 총괄대응	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 인사처 › 보수팀, 항목 10, PDF 175쪽
+data_org_performance_owners	org_team_853d96c9e0b2	보수팀	정부경영평가 ‘총인건비 관리’ 지표 관리 및 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 인사처 › 보수팀, 항목 11, PDF 175쪽
+data_org_performance_owners	org_team_d6e86c057b92	노사협력팀	정부경영평가 ‘노사관계’ 지표의 비계량 지표주관 및 총괄대응	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 노사협력처 › 노사협력팀, 항목 18, PDF 176쪽
+data_org_performance_owners	org_team_eeb36a200e54	복지후생팀	정부경영평가 ‘보수 및 복리후생(보수 및 복리후생 제도 부분)’ 지표의 비계량 지표주관 및 총괄대응	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 노사협력처 › 복지후생팀, 항목 13, PDF 177쪽
+data_org_performance_owners	org_team_4af527253bd6	정보보안1팀	정부경영평가 개인정보보호분야 지표관리 및 대응 주관	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 정보보안처 › 정보보안1팀, 항목 1, PDF 183쪽
+data_org_performance_owners	org_team_dfad7afb7e17	정보보안2팀	정부경영평가 정보보안분야 지표관리 및 대응 주관	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 정보보안처 › 정보보안2팀, 항목 1, PDF 184쪽
+data_org_performance_owners	org_team_e28641772f97	ESG추진팀	정부경영평가 ‘친환경·탄소중립’ 지표의 비계량 지표주관 및 총괄 대응	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제7절 사장직속 › 미래전략실 › ESG추진팀, 항목 4, PDF 187쪽
+data_org_performance_owners	org_team_3d88b4f80bd9	성과관리2팀	정부경영평가 지표 수정 및 개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제7절 사장직속 › 경영성과관리실 › 성과관리2팀, 항목 3, PDF 188쪽
+data_org_performance_owners	org_team_5821b1ce2f92	경영관리팀	정부경영평가 지표관리 : 경영공시(계량)	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제7절 사장직속 › 경영성과관리실 › 경영관리팀, 항목 7, PDF 189쪽
+data_org_performance_owners	org_team_42626a9cd947	감사1팀	정부경영평가 지표관리: 자체감사활동심사(계량)	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제8절 상임감사위원직속 › 감사실 › 감사1팀, 항목 9, PDF 190쪽
+data_org_performance_owners	org_team_48a29376775d	기획팀	정부경영평가 ‘국정과제 등 핵심 정책 이행을 위한 노력과 성과 가점’ 지표의 비계량 지표주관 및 총괄대응	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 기획조정실 › 기획팀, 항목 9, PDF 192쪽
+data_org_performance_owners	org_team_39a8a8489f5c	책임경영팀	정부경영평가 ‘전략기획’ 지표의 비계량 지표주관 및 총괄대응	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 기획조정실 › 책임경영팀, 항목 7, PDF 193쪽
+data_org_performance_owners	org_team_39a8a8489f5c	책임경영팀	정부경영평가 ‘윤리경영’ 지표의 비계량 지표주관 및 총괄대응	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 기획조정실 › 책임경영팀, 항목 19, PDF 193쪽
+data_org_performance_owners	org_team_3b1ec53540a1	재무계획팀	정부경영평가 ‘재무예산관리’ 비계량 지표주관 및 총괄대응	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 사업관리실 › 재무계획팀, 항목 12, PDF 196쪽
+data_org_performance_owners	org_team_b4a1685f7636	회계팀	정부경영평가 ‘재무성과관리(일반관리비 관리 제외)’ 지표 관리․수정․개선 등 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 재무처 › 회계팀, 항목 7, PDF 197쪽
+data_org_performance_owners	org_0037243	안전혁신단	정부경영평가 ‘안전 및 재난관리’ 지표관리 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 안전혁신단, 항목 2, PDF 204쪽
+data_org_performance_owners	org_0037243	안전혁신단	정부경영평가 ‘건설안전 및 재난관리노력(재해율 감소성 과)’ 지표관리·수정·개선 등 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 안전혁신단, 항목 3, PDF 204쪽
+data_org_performance_owners	org_0037243	안전혁신단	정부경영평가 ‘안전한 일터 조성을 위한 노력과 성과 가점’ 지표의 비계량 지표주관 및 총괄 대응	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 안전혁신단, 항목 4, PDF 204쪽
+data_org_committee_owners	org_team_ade660de9e5a	건설임대운영1팀	장기체납세대 주거지원위원회 및 생활안정사업 업무총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 건설임대사업처 › 건설임대운영1팀, 항목 11, PDF 35쪽
+data_org_committee_owners	org_team_a97062d2cabb	건설임대운영2팀	주택 및 상가건물 임대차 분쟁조정위원회 운영관련업무 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 건설임대사업처 › 건설임대운영2팀, 항목 13, PDF 36쪽
+data_org_committee_owners	org_team_a77af6c35c69	중앙공동주택관리분쟁조정위원회 사무국	분쟁조정위원회 개최 및 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지본부 › 공동주택관리지원센터 › 중앙공동주택관리분쟁조정위원회사무국, 항목 1, PDF 47쪽
+data_org_committee_owners	org_team_d884898f6f0f	설계검증1팀	설계검증위원회 운영업무	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제3절 공공주택본부 › 설계검증처 › 설계검증1팀, 항목 11, PDF 74~75쪽
+data_org_committee_owners	org_team_eb29cb9c77f7	설계검증2팀	설계검증위원회 운영업무 지원	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제3절 공공주택본부 › 설계검증처 › 설계검증2팀, 항목 7, PDF 75쪽
+data_org_committee_owners	org_team_7658f81fdc1b	전기계획팀	설계검증위원회 운영방안 수립 및 관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제3절 공공주택본부 › 공공주택전기처 › 전기계획팀, 항목 8, PDF 92쪽
+data_org_committee_owners	org_team_3b2ba941eee5	주택토목팀	공공주택 토목분야 자재·공법 선정위원회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제3절 공공주택본부 › 주거환경계획단 › 주택토목팀, 항목 8, PDF 98쪽
+data_org_committee_owners	org_team_02af64f56e74	지역사업관리팀	균형발전위원회 정책 지원 및 제도개선	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제4절 지역균형본부 › 지역균형계획처 › 지역사업관리팀, 항목 18, PDF 104쪽
+data_org_committee_owners	org_team_334fdf491fcc	토지은행사업팀	공급기준심사위원회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제4절 지역균형본부 › 지역균형사업처 › 토지은행사업팀, 항목 15, PDF 108쪽
+data_org_committee_owners	org_team_077dc585688d	금융사업계획팀	부동산금융사업 검토위원회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제4절 지역균형본부 › 부동산금융사업처 › 금융사업계획팀, 항목 5, PDF 137쪽
+data_org_committee_owners	org_team_077dc585688d	금융사업계획팀	부동산금융 자문위원회 운영 및 한국부동산금융투자포럼 등 대외기관 협력업무 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제4절 지역균형본부 › 부동산금융사업처 › 금융사업계획팀, 항목 6, PDF 137쪽
+data_org_committee_owners	org_team_23d70834c41e	안전기획팀	안전경영위원회 구성·운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 안전기획처 › 안전기획팀, 항목 5, PDF 141쪽
+data_org_committee_owners	org_team_90ea4dab96a2	건설관리팀	건설동행위원회(건설산업이미지개선협의체) 운영 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 건설관리처 › 건설관리팀, 항목 14, PDF 145쪽
+data_org_committee_owners	org_team_90ea4dab96a2	건설관리팀	기술자문위원회 운영 업무	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 건설관리처 › 건설관리팀, 항목 28, PDF 146쪽
+data_org_committee_owners	org_team_3a0e6a88a56a	건설심사1팀	기술자문위원회 운영 업무	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 건설관리처 › 건설심사1팀, 항목 3, PDF 147~148쪽
+data_org_committee_owners	org_team_7c37c6e893bc	건설심사2팀	주택분야 기술자문위원회 운영 업무	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 건설관리처 › 건설심사2팀, 항목 7, PDF 148~149쪽
+data_org_committee_owners	org_team_7c37c6e893bc	건설심사2팀	IT용역 제안서 평가 및 발주방법분과위원회 운영(기술심의위 원회 운영지침 제43조제1항4호 관련)	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 건설관리처 › 건설심사2팀, 항목 9, PDF 149쪽
+data_org_committee_owners	org_team_2c6d1e70e4ce	준공품질관리팀	하자심사 분쟁조정위원회 하자판정 처리·등록 총괄 관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 주택품질안전처 › 준공품질관리팀, 항목 7, PDF 155쪽
+data_org_committee_owners	org_team_d87eca5bbd19	단지기준팀	기술자문위원회 운영 업무	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 스마트단지기술처 › 단지기준팀, 항목 11, PDF 156쪽
+data_org_committee_owners	org_team_c3c16c1009d0	단지기술팀	기술심의위원회(구조·지반분야) 운영 업무	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 스마트단지기술처 › 단지기술팀, 항목 4, PDF 159쪽
+data_org_committee_owners	org_team_052e27aa6cac	단지원가심의팀	기술자문위원회 운영 업무	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 스마트단지기술처 › 단지원가심의팀, 항목 3, PDF 160~161쪽
+data_org_committee_owners	org_team_f982965ccbc8	주택원가심의팀	주택분야 기술심의(기술기준분과위원회) 운영업무	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 스마트주택기술처 › 주택원가심의팀, 항목 3, PDF 167쪽
+data_org_committee_owners	org_team_f982965ccbc8	주택원가심의팀	자재가격심의위원회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 스마트건설안전본부 › 스마트주택기술처 › 주택원가심의팀, 항목 14, PDF 169쪽
+data_org_committee_owners	org_team_9d31e63ea077	조직팀	기능조정위원회 구성 및 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 총무처 › 조직팀, 항목 2, PDF 171쪽
+data_org_committee_owners	org_team_f935d9911d9c	고객만족팀	고객만족위원회 구성 및 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 총무처 › 고객만족팀, 항목 6, PDF 172쪽
+data_org_committee_owners	org_team_f935d9911d9c	고객만족팀	사회공헌위원회 및 기부금심의위원회 운영 관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 총무처 › 고객만족팀, 항목 4, PDF 173쪽
+data_org_committee_owners	org_team_9c8329597771	IT운영계획팀	디지털플랫폼위원회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › IT운영처 › IT운영계획팀, 항목 10, PDF 178쪽
+data_org_committee_owners	org_team_594dbbd9796f	공사계약팀	계약심의위원회 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 공정계약처 › 공사계약팀, 항목 6, PDF 182쪽
+data_org_committee_owners	org_team_4074277289b4	법무팀	공정거래위원회 사건대응, 자율준수프로그램 및 중대재해 처벌법 관련 법률 및 사규지원	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제6절 경영관리본부 › 법무처 › 법무팀, 항목 6, PDF 182쪽
+data_org_committee_owners	org_team_7111185df0b5	미래혁신팀	적극행정 업무 총괄 및 적극행정위원회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제7절 사장직속 › 미래전략실 › 미래혁신팀, 항목 5, PDF 187쪽
+data_org_committee_owners	org_team_7111185df0b5	미래혁신팀	2030소통위원회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제7절 사장직속 › 미래전략실 › 미래혁신팀, 항목 6, PDF 187쪽
+data_org_committee_owners	org_team_5821b1ce2f92	경영관리팀	이사회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제7절 사장직속 › 경영성과관리실 › 경영관리팀, 항목 1, PDF 188쪽
+data_org_committee_owners	org_team_5821b1ce2f92	경영관리팀	임원추천위원회(사장, 상임감사위원, 비상임이사) 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제7절 사장직속 › 경영성과관리실 › 경영관리팀, 항목 2, PDF 188쪽
+data_org_committee_owners	org_team_42626a9cd947	감사1팀	감사위원회 구성·운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제8절 상임감사위원직속 › 감사실 › 감사1팀, 항목 6, PDF 190쪽
+data_org_committee_owners	org_team_060a88b031db	준법감시팀	준법감시위원회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제8절 상임감사위원직속 › 준법감시관 › 준법감시팀, 항목 15, PDF 191쪽
+data_org_committee_owners	org_team_39a8a8489f5c	책임경영팀	경영투자심사위원회(경영심사분과) 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 기획조정실 › 책임경영팀, 항목 4, PDF 193쪽
+data_org_committee_owners	org_team_39a8a8489f5c	책임경영팀	윤리경영위원회 및 청렴시민감사관 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 기획조정실 › 책임경영팀, 항목 13, PDF 193쪽
+data_org_committee_owners	org_team_244d2881cfdf	사업심의1·2팀	경영투자심사위원회(투자심사분과) 운영(신규사업선정 관련)	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 사업관리실 › 사업심의1․2팀, 항목 9, PDF 194쪽
+data_org_committee_owners	org_team_244d2881cfdf	사업심의1·2팀	경영투자심사위원회 제도 운영(토지 부문)	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 사업관리실 › 사업심의1․2팀, 항목 4, PDF 195쪽
+data_org_committee_owners	org_team_244d2881cfdf	사업심의1·2팀	경영투자심사위원회 제도 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 사업관리실 › 사업심의1․2팀, 항목 14, PDF 195쪽
+data_org_committee_owners	org_team_3695d039530b	자금기획팀	금융자산 운용위원회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 재무처 › 자금기획팀, 항목 4, PDF 196쪽
+data_org_committee_owners	org_team_b9a8b01a43b3	토지마케팅팀	택지조성원가의 산정·심의 기준 및 외부 심의위원회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 판매기획처 › 토지마케팅팀, 항목 3, PDF 199쪽
+data_org_committee_owners	org_team_b9a8b01a43b3	토지마케팅팀	부동산 시장동향 파악을 위한 자문위원회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 판매기획처 › 토지마케팅팀, 항목 23, PDF 200쪽
+data_org_committee_owners	org_team_0d8368848bd7	주택마케팅2팀	분양가 심사위원회 운영·관리	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 판매기획처 › 주택마케팅2팀, 항목 4, PDF 202쪽
+data_org_committee_owners	org_team_57ccd4394bb5	보상기획팀	지구지정 관련 중앙토지수용위원회 사전협의 지원	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 보상기획처 › 보상기획팀, 항목 7, PDF 202쪽
+data_org_committee_owners	org_0037243	안전혁신단	안전경영위원회 구성·운영 총괄	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 부사장직속 › 안전혁신단, 항목 6, PDF 204쪽
+data_org_committee_owners	org_team_d7b7e3736eb2	연구지원팀	토지·주택자문위원회 운영	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제10절 토지주택연구원 › 연구관리처 › 연구지원팀, 항목 5, PDF 205쪽
+data_org_external_cooperation	org_team_f299d99ab328	주거복지지원팀	주택관리공단 경영관리를 총괄한다.	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지지원팀, PDF 30쪽
+data_org_external_cooperation	org_team_f299d99ab328	주거복지지원팀	LH주거복지정보의 경영관리와 위·수탁 약정을 총괄하고 상담업무를 지원한다.	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 주거복지지원팀, PDF 31쪽, 항목 5~8
+data_org_external_cooperation	org_0036228	총무처	LH E&S 자회사 관리를 담당한다.	sources/lh-public/work-plans/originals/department-plans/6.2026년업무계획(경영관리본부).hwpx	Ⅰ. 일반현황 › 주요 업무 › 총무처
+data_org_external_cooperation	org_team_d1dd603d055d	임대자산계획팀	임대자산 소관 업무의 국토교통부 등 대외기관 대응을 총괄한다.	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제1절 임대자산계획팀, PDF 42쪽
+data_org_external_cooperation	org_team_96b5e3d00cf8	층간소음저감팀	국토교통부 층간소음 정책협의체 운영을 지원한다.	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 층간소음저감팀, PDF 165쪽
+data_org_external_cooperation	org_team_57ccd4394bb5	보상기획팀	지구지정 관련 중앙토지수용위원회 사전협의를 지원한다.	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제9절 보상기획팀, PDF 202쪽
+data_org_external_cooperation	org_team_154f0ebcb1bd	공정하도급관리팀	건설부문 시스템 기획과 개선에 관해 IT운영처와의 협의를 총괄한다.	sources/lh-public/rules/원본/735722-1.pdf	별표 6 제5절 공정하도급관리팀, PDF 147쪽

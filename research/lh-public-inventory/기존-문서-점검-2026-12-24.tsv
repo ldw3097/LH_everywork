@@ -1,0 +1,272 @@
+﻿점검 항목	문서 ID	구분	문서명	확인 내용	Markdown 경로
+기존 각주 원본 매핑 없음	annex	규정	별표 6 부서별 업무분장	annex-원문-14-29 · annex-원문-29-30 · annex-원문-43 · 직제세칙-별표6	design/문서/규정/별표 6 부서별 업무분장 (annex).md
+기존 각주 원본 매핑 없음	build	조직	건설사업처	위례사업팀 · 조직도-담당업무	design/문서/조직/건설사업처 (build).md
+기존 각주 원본 매핑 없음	buy	업무	기존주택 매입	공개-매입절차 · 매입임대-개요 · 서울조직도 · 직제세칙-주택매입계획팀 · 직제세칙-주택매입팀	design/문서/업무/기존주택 매입 (buy).md
+기존 각주 원본 매핑 없음	compensation	업무	보상	LH-보상공고 · LH-손실보상 · 계양부천-보상업무	design/문서/업무/보상 (compensation).md
+기존 각주 원본 매핑 없음	contract	업무	매입 계약	공개-매입절차 · 직제세칙-주택매입팀	design/문서/업무/매입 계약 (contract).md
+기존 각주 원본 매핑 없음	data_balance	자료	2026년 지역균형본부 업무계획	source_data_balance · 추진계획	design/문서/자료/2026년 지역균형본부 업무계획 (data_balance).md
+기존 각주 원본 매핑 없음	data_housing	자료	2026년 공공주택본부 업무계획	source_data_housing · 추진계획	design/문서/자료/2026년 공공주택본부 업무계획 (data_housing).md
+기존 각주 원본 매핑 없음	data_management	자료	2026년 경영관리본부 업무계획	source_data_management · 추진계획	design/문서/자료/2026년 경영관리본부 업무계획 (data_management).md
+기존 각주 원본 매핑 없음	data_safety	자료	2026년 스마트건설안전본부 업무계획	source_data_safety · 추진계획	design/문서/자료/2026년 스마트건설안전본부 업무계획 (data_safety).md
+기존 각주 원본 매핑 없음	data_urban	자료	2026년 국토도시본부 업무계획	source_data_urban · 추진계획	design/문서/자료/2026년 국토도시본부 업무계획 (data_urban).md
+기존 각주 원본 매핑 없음	dept	조직	매입임대사업처	매입약정지원1팀-원문 · 서울조직도 · 전세피해지원팀-원문 · 조직도-담당업무	design/문서/조직/매입임대사업처 (dept).md
+기존 각주 원본 매핑 없음	estimate	업무	감정평가	공개-매입절차 · 직제세칙-주택매입팀	design/문서/업무/감정평가 (estimate).md
+기존 각주 원본 매핑 없음	fix	업무	수선유지급여	LH-수선급여 · 서울조직도	design/문서/업무/수선유지급여 (fix).md
+기존 각주 원본 매핑 없음	gyosan	사업	하남교산 공공주택지구	하남교산-개요 · 하남보상판매팀	design/문서/사업/하남교산 공공주택지구 (gyosan).md
+기존 각주 원본 매핑 없음	handover	업무	시설물 인계인수	개발사업규정-시설이관 · 위례사업팀	design/문서/업무/시설물 인계인수 (handover).md
+기존 각주 원본 매핑 없음	hn	조직	하남사업본부	조직도-담당업무 · 하남보상판매팀	design/문서/조직/하남사업본부 (hn).md
+기존 각주 원본 매핑 없음	hnTeam	조직	보상판매팀	조직도-담당업무 · 하남보상판매팀	design/문서/조직/보상판매팀 (hnTeam).md
+기존 각주 원본 매핑 없음	hq	조직	주거복지본부	본사업무분장-hq · 본사업무분장-hq-29-32 · 본사업무분장-hq-32-37 · 본사업무분장-hq-37-41 · 본사업무분장-hq-41-48 · 주거복지-업무계획	design/문서/조직/주거복지본부 (hq).md
+기존 각주 원본 매핑 없음	law_lh	규정	한국토지주택공사법	공사법-본문	design/문서/규정/한국토지주택공사법 (law_lh).md
+기존 각주 원본 매핑 없음	law_lh_decree	규정	한국토지주택공사법 시행령	공사법-시행령	design/문서/규정/한국토지주택공사법 시행령 (law_lh_decree).md
+기존 각주 원본 매핑 없음	law_public_accounting_rules	규정	공기업ㆍ준정부기관 회계사무규칙	회계기준-본문 · 회계사무규칙-본문	design/문서/규정/공기업ㆍ준정부기관 회계사무규칙 (law_public_accounting_rules).md
+기존 각주 원본 매핑 없음	law_public_contract_rules	규정	공기업ㆍ준정부기관 계약사무규칙	LH계약사무-근거 · 계약사무규칙-본문	design/문서/규정/공기업ㆍ준정부기관 계약사무규칙 (law_public_contract_rules).md
+기존 각주 원본 매핑 없음	law_public_institutions	규정	공공기관의 운영에 관한 법률	계약사무규칙-본문 · 공공기관운영법-본문 · 회계사무규칙-본문	design/문서/규정/공공기관의 운영에 관한 법률 (law_public_institutions).md
+기존 각주 원본 매핑 없음	milestones	기타	매입임대 사업 주요 연혁	매입임대-개요	design/문서/기타/매입임대 사업 주요 연혁 (milestones).md
+기존 각주 원본 매핑 없음	ministry	외부기관	국토교통부	공사법-근거 · 국토교통부-직제 · 매입임대-개요	design/문서/외부기관/국토교통부 (ministry).md
+기존 각주 원본 매핑 없음	ny	조직	남양주사업본부	보상1팀 · 보상1팀-원문 · 보상2팀-원문 · 조직도-담당업무	design/문서/조직/남양주사업본부 (ny).md
+기존 각주 원본 매핑 없음	ny1	조직	보상1팀	보상1팀 · 조직도-담당업무	design/문서/조직/보상1팀 (ny1).md
+기존 각주 원본 매핑 없음	ny2	조직	보상2팀	보상2팀 · 조직도-담당업무	design/문서/조직/보상2팀 (ny2).md
+기존 각주 원본 매핑 없음	org_0030002	조직	비서실	비서실-담당업무 · 업무분장-186 · 직제-4	design/문서/조직/비서실 (org_0030002).md
+기존 각주 원본 매핑 없음	org_0030005	조직	감사실	source_org_0030005 · 직제규정-361-본사 · 직제시행세칙-286-190	design/문서/조직/감사실 (org_0030005).md
+기존 각주 원본 매핑 없음	org_0034456	조직	주거복지사업처	source_org_0034456 · 전세피해-원문	design/문서/조직/주거복지사업처 (org_0034456).md
+기존 각주 원본 매핑 없음	org_0034490	조직	주거복지사업처	source_org_0034490	design/문서/조직/주거복지사업처 (org_0034490).md
+기존 각주 원본 매핑 없음	org_0034516	조직	주거복지사업처	source_org_0034516	design/문서/조직/주거복지사업처 (org_0034516).md
+기존 각주 원본 매핑 없음	org_0034527	조직	주거복지사업처	source_org_0034527	design/문서/조직/주거복지사업처 (org_0034527).md
+기존 각주 원본 매핑 없음	org_0034555	조직	주거복지사업처	source_org_0034555	design/문서/조직/주거복지사업처 (org_0034555).md
+기존 각주 원본 매핑 없음	org_0034809	조직	계양부천사업본부	source_org_0034809 · 부천보상-원문	design/문서/조직/계양부천사업본부 (org_0034809).md
+기존 각주 원본 매핑 없음	org_0034875	조직	기획조정실	source_org_0034875 · 직제규정-361-본사 · 직제시행세칙-286-192 · 직제시행세칙-286-192-193	design/문서/조직/기획조정실 (org_0034875).md
+기존 각주 원본 매핑 없음	org_0034888	조직	재무처	source_org_0034888 · 직제규정-361-본사 · 직제시행세칙-286-192쪽-196-198 · 직제시행세칙-286-196 · 직제시행세칙-286-196-197 · 직제시행세칙-286-197 · 직제시행세칙-286-197-198	design/문서/조직/재무처 (org_0034888).md
+기존 각주 원본 매핑 없음	org_0035442	조직	LH품질시험인정센터	source_org_0035442 · 직제규정-361-본사 · 직제시행세칙-286-205 · 직제시행세칙-286-205-206	design/문서/조직/LH품질시험인정센터 (org_0035442).md
+기존 각주 원본 매핑 없음	org_0035445	조직	LH인재개발원	업무분장-207 · 조직도	design/문서/조직/LH인재개발원 (org_0035445).md
+기존 각주 원본 매핑 없음	org_0035645	조직	홍보실	업무분장-186 · 업무분장-186-187 · 조직도	design/문서/조직/홍보실 (org_0035645).md
+기존 각주 원본 매핑 없음	org_0035813	조직	광명시흥사업본부	source_org_0035813 · 광명시흥보상-원문	design/문서/조직/광명시흥사업본부 (org_0035813).md
+기존 각주 원본 매핑 없음	org_0035857	조직	주거복지사업처	source_org_0035857 · 임대공급팀-원문	design/문서/조직/주거복지사업처 (org_0035857).md
+기존 각주 원본 매핑 없음	org_0036028	조직	판매기획처	source_org_0036028 · 직제규정-361-본사 · 직제시행세칙-286-199-200 · 직제시행세칙-286-199-202 · 직제시행세칙-286-200 · 직제시행세칙-286-200-201 · 직제시행세칙-286-201-202	design/문서/조직/판매기획처 (org_0036028).md
+기존 각주 원본 매핑 없음	org_0036125	조직	준법감시관	source_org_0036125 · 직제규정-361-본사 · 직제시행세칙-286-190-191 · 직제시행세칙-286-191	design/문서/조직/준법감시관 (org_0036125).md
+기존 각주 원본 매핑 없음	org_0036176	조직	경영성과관리실	source_org_0036176 · 직제규정-361-본사 · 직제시행세칙-286-187-188 · 직제시행세칙-286-187-189 · 직제시행세칙-286-188 · 직제시행세칙-286-188-189	design/문서/조직/경영성과관리실 (org_0036176).md
+기존 각주 원본 매핑 없음	org_0036188	조직	사업관리실	source_org_0036188 · 직제규정-361-본사 · 직제시행세칙-286-193-194 · 직제시행세칙-286-193-196 · 직제시행세칙-286-194 · 직제시행세칙-286-194-196	design/문서/조직/사업관리실 (org_0036188).md
+기존 각주 원본 매핑 없음	org_0036189	조직	보상기획처	source_org_0036189 · 직제규정-361-본사 · 직제시행세칙-286-202 · 직제시행세칙-286-202-203 · 직제시행세칙-286-202-204 · 직제시행세칙-286-203-204	design/문서/조직/보상기획처 (org_0036189).md
+기존 각주 원본 매핑 없음	org_0036193	조직	주거복지계획처	source_org_0036193 · 본사업무분장-org_0036193 · 본사업무분장-org_0036193-29 · 본사업무분장-org_0036193-29-30 · 본사업무분장-org_0036193-30-31 · 본사업무분장-org_0036193-31-32	design/문서/조직/주거복지계획처 (org_0036193).md
+기존 각주 원본 매핑 없음	org_0036194	조직	건설임대사업처	source_org_0036194 · 갱신-w25 · 갱신-w26 · 갱신-wplan · 본사업무분장-org_0036194 · 본사업무분장-org_0036194-32 · 본사업무분장-org_0036194-32-34 · 본사업무분장-org_0036194-34-35 · 본사업무분장-org_0036194-35-36 · 본사업무분장-org_0036194-36-37	design/문서/조직/건설임대사업처 (org_0036194).md
+기존 각주 원본 매핑 없음	org_0036196	조직	임대자산관리처	source_org_0036196 · 갱신-w25 · 갱신-w26 · 본사업무분장-org_0036196 · 본사업무분장-org_0036196-41-43 · 본사업무분장-org_0036196-43 · 본사업무분장-org_0036196-43-45 · 본사업무분장-org_0036196-45-46	design/문서/조직/임대자산관리처 (org_0036196).md
+기존 각주 원본 매핑 없음	org_0036198	조직	국토도시본부	source_org_0036198 · 국토도시업무계획 · 국토도시업무계획-일반현황 · 업무분장-49-51 · 업무분장-49-52 · 업무분장-52-58 · 업무분장-58-66 · 업무분장-66	design/문서/조직/국토도시본부 (org_0036198).md
+기존 각주 원본 매핑 없음	org_0036200	조직	공공택지사업처	source_org_0036200 · 국토도시업무계획-일반현황 · 업무분장-56-57 · 업무분장-56-58 · 업무분장-57 · 업무분장-57-58	design/문서/조직/공공택지사업처 (org_0036200).md
+기존 각주 원본 매핑 없음	org_0036201	조직	선교통환경처	source_org_0036201 · 국토도시업무계획-일반현황 · 업무분장-58-59 · 업무분장-58-61 · 업무분장-59-60 · 업무분장-60-61 · 업무분장-61	design/문서/조직/선교통환경처 (org_0036201).md
+기존 각주 원본 매핑 없음	org_0036203	조직	도시경관처	업무분장-66-67 · 업무분장-67 · 조직도	design/문서/조직/도시경관처 (org_0036203).md
+기존 각주 원본 매핑 없음	org_0036204	조직	스마트도시계획처	source_org_0036204 · 업무분장-49 · 업무분장-49-50 · 업무분장-49-52 · 업무분장-50-51 · 업무분장-51-52	design/문서/조직/스마트도시계획처 (org_0036204).md
+기존 각주 원본 매핑 없음	org_0036205	조직	도시기반처	업무분장-61-64 · 업무분장-61-66 · 업무분장-64-66 · 조직도	design/문서/조직/도시기반처 (org_0036205).md
+기존 각주 원본 매핑 없음	org_0036206	조직	공공주택본부	source_org_0036206 · 공공주택-2026계획 · 본사업무분장-org_0036206 · 본사업무분장-org_0036206-68-74 · 본사업무분장-org_0036206-74-79 · 본사업무분장-org_0036206-79-89	design/문서/조직/공공주택본부 (org_0036206).md
+기존 각주 원본 매핑 없음	org_0036207	조직	주거혁신처	source_org_0036207 · 본사업무분장-org_0036207 · 본사업무분장-org_0036207-68-69 · 본사업무분장-org_0036207-69-71 · 본사업무분장-org_0036207-71-73 · 본사업무분장-org_0036207-73-74	design/문서/조직/주거혁신처 (org_0036207).md
+기존 각주 원본 매핑 없음	org_0036208	조직	설계검증처	source_org_0036208 · 갱신-h25 · 갱신-h26 · 본사업무분장-org_0036208 · 본사업무분장-org_0036208-74-76 · 본사업무분장-org_0036208-76-78 · 본사업무분장-org_0036208-78-79	design/문서/조직/설계검증처 (org_0036208).md
+기존 각주 원본 매핑 없음	org_0036209	조직	공공주택사업처	source_org_0036209 · 갱신-h25 · 갱신-h26 · 공공주택-2026계획 · 본사업무분장-org_0036209 · 본사업무분장-org_0036209-79-80 · 본사업무분장-org_0036209-80-81 · 본사업무분장-org_0036209-81-82 · 본사업무분장-org_0036209-82	design/문서/조직/공공주택사업처 (org_0036209).md
+기존 각주 원본 매핑 없음	org_0036210	조직	민간협력사업처	source_org_0036210 · 공공주택-2026계획 · 본사업무분장-org_0036210 · 본사업무분장-org_0036210-82-84 · 본사업무분장-org_0036210-84-86 · 본사업무분장-org_0036210-86-88 · 본사업무분장-org_0036210-88-89	design/문서/조직/민간협력사업처 (org_0036210).md
+기존 각주 원본 매핑 없음	org_0036212	조직	지역균형본부	source_org_0036212 · 업무분장-109-125 · 업무분장-128-133 · 업무분장-99-109 · 지역균형업무계획	design/문서/조직/지역균형본부 (org_0036212).md
+기존 각주 원본 매핑 없음	org_0036214	조직	산업단지처	source_org_0036214 · 업무분장-128-129 · 업무분장-128-133 · 업무분장-129-131 · 업무분장-130-131 · 업무분장-131-132 · 업무분장-132-133 · 지역균형업무계획	design/문서/조직/산업단지처 (org_0036214).md
+기존 각주 원본 매핑 없음	org_0036216	조직	글로벌사업처	업무분장-133-136 · 업무분장-136 · 조직도	design/문서/조직/글로벌사업처 (org_0036216).md
+기존 각주 원본 매핑 없음	org_0036217	조직	부동산금융사업처	업무분장-136-137 · 업무분장-136-140 · 업무분장-137-140 · 조직도	design/문서/조직/부동산금융사업처 (org_0036217).md
+기존 각주 원본 매핑 없음	org_0036220	조직	신도시사업1처	source_org_0036220 · 국토도시업무계획-일반현황 · 업무분장-52 · 업무분장-52-53 · 업무분장-52-54 · 업무분장-53 · 업무분장-53-54	design/문서/조직/신도시사업1처 (org_0036220).md
+기존 각주 원본 매핑 없음	org_0036221	조직	신도시사업2처	업무분장-54-55 · 업무분장-55 · 조직도	design/문서/조직/신도시사업2처 (org_0036221).md
+기존 각주 원본 매핑 없음	org_0036227	조직	경영관리본부	hq-ops-admin · hq-ops-ai-data · hq-ops-chart · hq-ops-contract · hq-ops-emergency · hq-ops-it · hq-ops-law · hq-ops-mgmt-direction · hq-ops-mgmt-plan · hq-ops-security · source_org_0036227	design/문서/조직/경영관리본부 (org_0036227).md
+기존 각주 원본 매핑 없음	org_0036228	조직	총무처	업무분장-171-172 · 업무분장-171-174 · 업무분장-172-174 · 조직도	design/문서/조직/총무처 (org_0036228).md
+기존 각주 원본 매핑 없음	org_0036229	조직	인사처	업무분장-174-175 · 업무분장-174-176 · 업무분장-175-176 · 조직도	design/문서/조직/인사처 (org_0036229).md
+기존 각주 원본 매핑 없음	org_0036230	조직	노사협력처	업무분장-176 · 업무분장-176-178 · 조직도	design/문서/조직/노사협력처 (org_0036230).md
+기존 각주 원본 매핑 없음	org_0036231	조직	IT운영처	hq-ops-ai-data · hq-ops-it · hq-ops-it-infra · hq-ops-it-planning · hq-ops-it-system · hq-ops-mgmt-plan · hq-ops-security · source_org_0036231	design/문서/조직/IT운영처 (org_0036231).md
+기존 각주 원본 매핑 없음	org_0036232	조직	공정계약처	hq-ops-build-bid · hq-ops-construction-contract · hq-ops-contract · hq-ops-mgmt-plan · hq-ops-service-contract · source_org_0036232	design/문서/조직/공정계약처 (org_0036232).md
+기존 각주 원본 매핑 없음	org_0036233	조직	법무처	hq-ops-law · hq-ops-law-litigation · hq-ops-law-policy · hq-ops-mgmt-plan · source_org_0036233	design/문서/조직/법무처 (org_0036233).md
+기존 각주 원본 매핑 없음	org_0036234	조직	비상계획실	업무분장-184 · 조직도	design/문서/조직/비상계획실 (org_0036234).md
+기존 각주 원본 매핑 없음	org_0036235	조직	토지주택박물관	업무분장-184-185 · 업무분장-185 · 조직도	design/문서/조직/토지주택박물관 (org_0036235).md
+기존 각주 원본 매핑 없음	org_0036236	조직	연구관리처	source_org_0036236 · 직제규정-361-본사 · 직제시행세칙-286-205	design/문서/조직/연구관리처 (org_0036236).md
+기존 각주 원본 매핑 없음	org_0036249	조직	주거복지사업처	source_org_0036249	design/문서/조직/주거복지사업처 (org_0036249).md
+기존 각주 원본 매핑 없음	org_0036254	조직	주거복지사업처	source_org_0036254	design/문서/조직/주거복지사업처 (org_0036254).md
+기존 각주 원본 매핑 없음	org_0036258	조직	주거복지사업처	source_org_0036258	design/문서/조직/주거복지사업처 (org_0036258).md
+기존 각주 원본 매핑 없음	org_0036261	조직	국가스마트시티사업단	source_org_0036261	design/문서/조직/국가스마트시티사업단 (org_0036261).md
+기존 각주 원본 매핑 없음	org_0036262	조직	공동주택관리지원센터	업무분장-46-47 · 업무분장-46-48 · 업무분장-47 · 업무분장-47-48 · 조직도	design/문서/조직/공동주택관리지원센터 (org_0036262).md
+기존 각주 원본 매핑 없음	org_0036449	조직	임대공급운영팀	source_org_0036449	design/문서/조직/임대공급운영팀 (org_0036449).md
+기존 각주 원본 매핑 없음	org_0036487	조직	구리갈매사업팀	source_org_0036487	design/문서/조직/구리갈매사업팀 (org_0036487).md
+기존 각주 원본 매핑 없음	org_0036649	조직	건설사업팀	source_org_0036649	design/문서/조직/건설사업팀 (org_0036649).md
+기존 각주 원본 매핑 없음	org_0036650	조직	주거복지사업팀	source_org_0036650	design/문서/조직/주거복지사업팀 (org_0036650).md
+기존 각주 원본 매핑 없음	org_0036668	조직	시범도시계획팀	source_org_0036668	design/문서/조직/시범도시계획팀 (org_0036668).md
+기존 각주 원본 매핑 없음	org_0036978	조직	주거환경계획단	업무분장-95-97 · 업무분장-95-98 · 업무분장-97-98 · 조직도	design/문서/조직/주거환경계획단 (org_0036978).md
+기존 각주 원본 매핑 없음	org_0036979	조직	지역균형계획처	source_org_0036979 · 업무분장-101 · 업무분장-101-102 · 업무분장-103-104 · 업무분장-99-100 · 업무분장-99-101 · 업무분장-99-104	design/문서/조직/지역균형계획처 (org_0036979).md
+기존 각주 원본 매핑 없음	org_0036980	조직	지역균형사업처	업무분장-105-107 · 업무분장-105-109 · 업무분장-107-109 · 조직도	design/문서/조직/지역균형사업처 (org_0036980).md
+기존 각주 원본 매핑 없음	org_0036981	조직	도시정비사업처	source_org_0036981 · 업무분장-109-110 · 업무분장-110-112 · 업무분장-112-114 · 업무분장-114-121 · 업무분장-121-124 · 업무분장-125 · 지역균형업무계획	design/문서/조직/도시정비사업처 (org_0036981).md
+기존 각주 원본 매핑 없음	org_0036982	조직	신도시정비처	업무분장-124-125 · 업무분장-124-128 · 업무분장-125-128 · 조직도	design/문서/조직/신도시정비처 (org_0036982).md
+기존 각주 원본 매핑 없음	org_0036983	조직	스마트건설안전본부	hq-ops-build · hq-ops-chart · hq-ops-contract · hq-ops-quality-all · hq-ops-safe · hq-ops-safety-direction · hq-ops-safety-innovation · hq-ops-safety-plan · hq-ops-tech-all · source_org_0036983	design/문서/조직/스마트건설안전본부 (org_0036983).md
+기존 각주 원본 매핑 없음	org_0036984	조직	안전기획처	hq-ops-safe · hq-ops-safe-asset · hq-ops-safe-disaster · hq-ops-safe-plan · hq-ops-safe-site · hq-ops-safety-innovation · source_org_0036984	design/문서/조직/안전기획처 (org_0036984).md
+기존 각주 원본 매핑 없음	org_0036985	조직	건설관리처	hq-ops-build · hq-ops-build-admin · hq-ops-build-bid · hq-ops-build-subcontract · hq-ops-contract · source_org_0036985	design/문서/조직/건설관리처 (org_0036985).md
+기존 각주 원본 매핑 없음	org_0036988	조직	스마트단지기술처	업무분장-156-158 · 업무분장-156-163 · 업무분장-158-160 · 업무분장-160-161 · 업무분장-161-163 · 조직도	design/문서/조직/스마트단지기술처 (org_0036988).md
+기존 각주 원본 매핑 없음	org_0036989	조직	스마트주택기술처	hq-ops-home-cost · hq-ops-home-equipment · hq-ops-home-noise · hq-ops-home-partnership · hq-ops-home-performance · hq-ops-home-tech · source_org_0036989	design/문서/조직/스마트주택기술처 (org_0036989).md
+기존 각주 원본 매핑 없음	org_0036990	조직	정보보안처	업무분장-183-184 · 업무분장-184 · 조직도	design/문서/조직/정보보안처 (org_0036990).md
+기존 각주 원본 매핑 없음	org_0037059	조직	매입약정지원1팀	source_org_0037059	design/문서/조직/매입약정지원1팀 (org_0037059).md
+기존 각주 원본 매핑 없음	org_0037063	조직	전세피해지원팀	source_org_0037063	design/문서/조직/전세피해지원팀 (org_0037063).md
+기존 각주 원본 매핑 없음	org_0037148	조직	전세피해지원팀	source_org_0037148 · 업무분장-244-245	design/문서/조직/전세피해지원팀 (org_0037148).md
+기존 각주 원본 매핑 없음	org_0037151	조직	주택건설팀	source_org_0037151	design/문서/조직/주택건설팀 (org_0037151).md
+기존 각주 원본 매핑 없음	org_0037205	조직	공공주택설비처	업무분장-89-90 · 업무분장-89-91 · 업무분장-90-91 · 업무분장-91 · 조직도	design/문서/조직/공공주택설비처 (org_0037205).md
+기존 각주 원본 매핑 없음	org_0037206	조직	공공주택전기처	업무분장-92-93 · 업무분장-92-94 · 업무분장-93-94 · 업무분장-94 · 조직도	design/문서/조직/공공주택전기처 (org_0037206).md
+기존 각주 원본 매핑 없음	org_0037223	조직	단지품질안전처	hq-ops-safe-site · hq-ops-site-inspection · hq-ops-site-quality · hq-ops-site-standard · hq-ops-site-supervision · source_org_0037223	design/문서/조직/단지품질안전처 (org_0037223).md
+기존 각주 원본 매핑 없음	org_0037224	조직	주택품질안전처	단지품질-분장 · 주택품질-감리 · 주택품질-기준 · 주택품질-분장 · 주택품질-시공 · 주택품질-조직도 · 주택품질-준공	design/문서/조직/주택품질안전처 (org_0037224).md
+기존 각주 원본 매핑 없음	org_0037243	조직	안전혁신단	조직도-안전혁신단 · 직제시행세칙-286-204	design/문서/조직/안전혁신단 (org_0037243).md
+기존 각주 원본 매핑 없음	org_0037280	조직	도시정비사업처	source_org_0037280 · 신도시정비팀-원문	design/문서/조직/도시정비사업처 (org_0037280).md
+기존 각주 원본 매핑 없음	org_0037285	조직	신도시정비팀	source_org_0037285	design/문서/조직/신도시정비팀 (org_0037285).md
+기존 각주 원본 매핑 없음	org_0037301	조직	보상3팀	source_org_0037301	design/문서/조직/보상3팀 (org_0037301).md
+기존 각주 원본 매핑 없음	org_0037341	조직	보상팀	source_org_0037341	design/문서/조직/보상팀 (org_0037341).md
+기존 각주 원본 매핑 없음	org_ai_innovation	조직	AI혁신처	직제규정-361-본사 · 직제시행세칙-286-198 · 직제시행세칙-286-198-199 · 직제시행세칙-286-199	design/문서/조직/AI혁신처 (org_ai_innovation).md
+기존 각주 원본 매핑 없음	org_ai_innovation_team	조직	AI혁신팀	직제시행세칙-286-198 · 직제시행세칙-286-198-199 · 직제시행세칙-286-199	design/문서/조직/AI혁신팀 (org_ai_innovation_team).md
+기존 각주 원본 매핑 없음	org_area_a10705020000	조직	인천지역본부	source_org_area_a10705020000	design/문서/조직/인천지역본부 (org_area_a10705020000).md
+기존 각주 원본 매핑 없음	org_area_a10705030000	조직	경기남부지역본부	source_org_area_a10705030000	design/문서/조직/경기남부지역본부 (org_area_a10705030000).md
+기존 각주 원본 매핑 없음	org_area_a10705040000	조직	경기북부지역본부	source_org_area_a10705040000	design/문서/조직/경기북부지역본부 (org_area_a10705040000).md
+기존 각주 원본 매핑 없음	org_area_a10705050000	조직	부산울산지역본부	source_org_area_a10705050000	design/문서/조직/부산울산지역본부 (org_area_a10705050000).md
+기존 각주 원본 매핑 없음	org_area_a10705060000	조직	대전충남지역본부	source_org_area_a10705060000	design/문서/조직/대전충남지역본부 (org_area_a10705060000).md
+기존 각주 원본 매핑 없음	org_area_a10705070000	조직	광주전남지역본부	source_org_area_a10705070000	design/문서/조직/광주전남지역본부 (org_area_a10705070000).md
+기존 각주 원본 매핑 없음	org_area_a10705080000	조직	대구경북지역본부	source_org_area_a10705080000	design/문서/조직/대구경북지역본부 (org_area_a10705080000).md
+기존 각주 원본 매핑 없음	org_area_a10705090000	조직	경남지역본부	source_org_area_a10705090000	design/문서/조직/경남지역본부 (org_area_a10705090000).md
+기존 각주 원본 매핑 없음	org_area_a10705100000	조직	세종특별본부	source_org_area_a10705100000	design/문서/조직/세종특별본부 (org_area_a10705100000).md
+기존 각주 원본 매핑 없음	org_area_a10705110000	조직	강원지역본부	source_org_area_a10705110000	design/문서/조직/강원지역본부 (org_area_a10705110000).md
+기존 각주 원본 매핑 없음	org_area_a10705120000	조직	충북지역본부	source_org_area_a10705120000	design/문서/조직/충북지역본부 (org_area_a10705120000).md
+기존 각주 원본 매핑 없음	org_area_a10705130000	조직	전북지역본부	source_org_area_a10705130000	design/문서/조직/전북지역본부 (org_area_a10705130000).md
+기존 각주 원본 매핑 없음	org_area_a10705140000	조직	제주지역본부	source_org_area_a10705140000	design/문서/조직/제주지역본부 (org_area_a10705140000).md
+기존 각주 원본 매핑 없음	org_area_a10705150000	조직	수도권정비사업특별본부	source_org_area_a10705150000	design/문서/조직/수도권정비사업특별본부 (org_area_a10705150000).md
+기존 각주 원본 매핑 없음	org_hq_communications	조직	소통실	상위규정-3-4	design/문서/조직/소통실 (org_hq_communications).md
+기존 각주 원본 매핑 없음	org_hq_future_strategy	조직	미래전략실	상위규정-3-4 · 업무분장-187	design/문서/조직/미래전략실 (org_hq_future_strategy).md
+기존 각주 원본 매핑 없음	permit	업무	인허가	개발사업규정-11 · 개발사업규정-12-13 · 개발사업규정-16 · 개발사업규정-24 · 선바위-승인고시 · 울산단지조성1팀	design/문서/업무/인허가 (permit).md
+기존 각주 원본 매핑 없음	plan	조직	주택매입계획팀	본사업무분장-plan · 본사조직도 · 주택매입계획-지역분장 · 직제세칙-주택매입계획팀	design/문서/조직/주택매입계획팀 (plan).md
+기존 각주 원본 매핑 없음	policy	조직	매입임대사업처	갱신-w25 · 갱신-w26 · 갱신-wplan · 본사업무분장-policy · 본사업무분장-policy-37-38 · 본사업무분장-policy-38-39 · 본사업무분장-policy-39-40 · 본사업무분장-policy-40-41 · 주거복지-업무계획	design/문서/조직/매입임대사업처 (policy).md
+기존 각주 원본 매핑 없음	project	업무	매입임대사업	갱신-wplan · 구분-계약실적 · 매입임대-개요	design/문서/업무/매입임대사업 (project).md
+기존 각주 원본 매핑 없음	project_731474	사업	경산대임 공공주택지구	source_project_731474	design/문서/사업/경산대임 공공주택지구 (project_731474).md
+기존 각주 원본 매핑 없음	project_731475	사업	고양덕은 도시개발지구	source_project_731475	design/문서/사업/고양덕은 도시개발지구 (project_731475).md
+기존 각주 원본 매핑 없음	project_731476	사업	고양장항 공공주택지구	source_project_731476 · 갱신-jang	design/문서/사업/고양장항 공공주택지구 (project_731476).md
+기존 각주 원본 매핑 없음	project_731478	사업	고양창릉 공공주택지구	source_project_731478 · 갱신-s03	design/문서/사업/고양창릉 공공주택지구 (project_731478).md
+기존 각주 원본 매핑 없음	project_731479	사업	과천과천 공공주택지구	source_project_731479	design/문서/사업/과천과천 공공주택지구 (project_731479).md
+기존 각주 원본 매핑 없음	project_731480	사업	과천주암 기업형임대주택 공급촉진지구	source_project_731480	design/문서/사업/과천주암 기업형임대주택 공급촉진지구 (project_731480).md
+기존 각주 원본 매핑 없음	project_731481	사업	과천지식정보타운 공공주택지구	source_project_731481	design/문서/사업/과천지식정보타운 공공주택지구 (project_731481).md
+기존 각주 원본 매핑 없음	project_731484	사업	군포대야미 공공주택지구	source_project_731484	design/문서/사업/군포대야미 공공주택지구 (project_731484).md
+기존 각주 원본 매핑 없음	project_731485	사업	남양주양정역세권 도시개발사업	source_project_731485	design/문서/사업/남양주양정역세권 도시개발사업 (project_731485).md
+기존 각주 원본 매핑 없음	project_731488	사업	남양주진접2 공공주택지구	source_project_731488	design/문서/사업/남양주진접2 공공주택지구 (project_731488).md
+기존 각주 원본 매핑 없음	project_731489	사업	대구연호 공공주택지구 조성사업	source_project_731489	design/문서/사업/대구연호 공공주택지구 조성사업 (project_731489).md
+기존 각주 원본 매핑 없음	project_731491	사업	부산·진해경제자유구역 명지지구 개발사업	source_project_731491	design/문서/사업/부산·진해경제자유구역 명지지구 개발사업 (project_731491).md
+기존 각주 원본 매핑 없음	project_731493	사업	부천대장 공공주택지구	source_project_731493	design/문서/사업/부천대장 공공주택지구 (project_731493).md
+기존 각주 원본 매핑 없음	project_731494	사업	부천역곡 공공주택지구	source_project_731494	design/문서/사업/부천역곡 공공주택지구 (project_731494).md
+기존 각주 원본 매핑 없음	project_731496	사업	성남금토 공공주택지구	source_project_731496	design/문서/사업/성남금토 공공주택지구 (project_731496).md
+기존 각주 원본 매핑 없음	project_731497	사업	성남낙생 공공주택지구	source_project_731497	design/문서/사업/성남낙생 공공주택지구 (project_731497).md
+기존 각주 원본 매핑 없음	project_731499	사업	수원당수 공공주택지구	source_project_731499	design/문서/사업/수원당수 공공주택지구 (project_731499).md
+기존 각주 원본 매핑 없음	project_731500	사업	수원당수2 공공주택지구	source_project_731500 · 당수-구분	design/문서/사업/수원당수2 공공주택지구 (project_731500).md
+기존 각주 원본 매핑 없음	project_731501	사업	시흥거모 공공주택지구	source_project_731501	design/문서/사업/시흥거모 공공주택지구 (project_731501).md
+기존 각주 원본 매핑 없음	project_731503	사업	아산탕정2 도시개발사업	source_project_731503	design/문서/사업/아산탕정2 도시개발사업 (project_731503).md
+기존 각주 원본 매핑 없음	project_731506	사업	양산사송 공공주택지구 조성사업	source_project_731506	design/문서/사업/양산사송 공공주택지구 조성사업 (project_731506).md
+기존 각주 원본 매핑 없음	project_731507	사업	양주옥정 택지개발지구	source_project_731507	design/문서/사업/양주옥정 택지개발지구 (project_731507).md
+기존 각주 원본 매핑 없음	project_731509	사업	울산다운2 공공주택지구 조성사업	source_project_731509	design/문서/사업/울산다운2 공공주택지구 조성사업 (project_731509).md
+기존 각주 원본 매핑 없음	project_731513	사업	인천검단	source_project_731513	design/문서/사업/인천검단 (project_731513).md
+기존 각주 원본 매핑 없음	project_731514	사업	인천계양 테크노밸리 공공주택지구	source_project_731514	design/문서/사업/인천계양 테크노밸리 공공주택지구 (project_731514).md
+기존 각주 원본 매핑 없음	project_731516	사업	인천경제자유구역 영종지구(영종하늘도시) 개발사업	source_project_731516	design/문서/사업/인천경제자유구역 영종지구(영종하늘도시) 개발사업 (project_731516).md
+기존 각주 원본 매핑 없음	project_731517	사업	인천경제자유구역 청라국제도시 개발사업	source_project_731517	design/문서/사업/인천경제자유구역 청라국제도시 개발사업 (project_731517).md
+기존 각주 원본 매핑 없음	project_731518	사업	충남도청 이전 신도시(내포신도시) 도시개발지구	source_project_731518	design/문서/사업/충남도청 이전 신도시(내포신도시) 도시개발지구 (project_731518).md
+기존 각주 원본 매핑 없음	project_731519	사업	파주운정3 택지개발지구	source_project_731519	design/문서/사업/파주운정3 택지개발지구 (project_731519).md
+기존 각주 원본 매핑 없음	project_731524	사업	행정중심복합도시	source_project_731524	design/문서/사업/행정중심복합도시 (project_731524).md
+기존 각주 원본 매핑 없음	project_731525	사업	화성동탄2 택지개발지구	source_project_731525	design/문서/사업/화성동탄2 택지개발지구 (project_731525).md
+기존 각주 원본 매핑 없음	project_731527	사업	광명시흥 공공주택지구	source_project_731527	design/문서/사업/광명시흥 공공주택지구 (project_731527).md
+기존 각주 원본 매핑 없음	project_731534	사업	대전소제 민간참여 주거환경개선사업	source_project_731534	design/문서/사업/대전소제 민간참여 주거환경개선사업 (project_731534).md
+기존 각주 원본 매핑 없음	project_731535	사업	부산대저 공공주택지구 조성사업	source_project_731535	design/문서/사업/부산대저 공공주택지구 조성사업 (project_731535).md
+기존 각주 원본 매핑 없음	project_731536	사업	세종연기 공공주택지구 조성사업	source_project_731536	design/문서/사업/세종연기 공공주택지구 조성사업 (project_731536).md
+기존 각주 원본 매핑 없음	project_731540	사업	세종 스마트 국가산단	source_project_731540	design/문서/사업/세종 스마트 국가산단 (project_731540).md
+기존 각주 원본 매핑 없음	project_731542	사업	용인 첨단시스템반도체 클러스터 국가산업단지	source_project_731542	design/문서/사업/용인 첨단시스템반도체 클러스터 국가산업단지 (project_731542).md
+기존 각주 원본 매핑 없음	project_731543	사업	광주산정 공공주택지구 조성사업	source_project_731543	design/문서/사업/광주산정 공공주택지구 조성사업 (project_731543).md
+기존 각주 원본 매핑 없음	project_731548	사업	오송제3생명과학단지	source_project_731548	design/문서/사업/오송제3생명과학단지 (project_731548).md
+기존 각주 원본 매핑 없음	project_731552	사업	약수역 인근	source_project_731552	design/문서/사업/약수역 인근 (project_731552).md
+기존 각주 원본 매핑 없음	project_731555	사업	불광동 329-32	source_project_731555 · 갱신-j4PDF	design/문서/사업/불광동 329-32 (project_731555).md
+기존 각주 원본 매핑 없음	project_731580	사업	아산탕정 택지개발지구	아산탕정-완료공시	design/문서/사업/아산탕정 택지개발지구 (project_731580).md
+기존 각주 원본 매핑 없음	project_731581	사업	오산세교2 택지개발지구	오산세교2-완료공시 · 오산세교2-준공확인	design/문서/사업/오산세교2 택지개발지구 (project_731581).md
+기존 각주 원본 매핑 없음	project_731582	사업	하남감일 공공주택지구	하남감일-완료공시 · 하남감일-인수	design/문서/사업/하남감일 공공주택지구 (project_731582).md
+기존 각주 원본 매핑 없음	project_changneung_s03	사업	고양창릉 S-3블록 공공분양	갱신-s03	design/문서/사업/고양창릉 S-3블록 공공분양 (project_changneung_s03).md
+기존 각주 원본 매핑 없음	project_janghang_a2	사업	고양장항 A-2블록 신혼희망타운	갱신-jang	design/문서/사업/고양장항 A-2블록 신혼희망타운 (project_janghang_a2).md
+기존 각주 원본 매핑 없음	project_janghang_a4	사업	고양장항 A-4블록 신혼희망타운	갱신-jang	design/문서/사업/고양장항 A-4블록 신혼희망타운 (project_janghang_a4).md
+기존 각주 원본 매핑 없음	project_janghang_a5	사업	고양장항 A-5블록 신혼희망타운	갱신-jang	design/문서/사업/고양장항 A-5블록 신혼희망타운 (project_janghang_a5).md
+기존 각주 원본 매핑 없음	project_jeungsan4	사업	서울 증산4 도심 공공주택 복합사업	갱신-j4 · 갱신-j4PDF	design/문서/사업/서울 증산4 도심 공공주택 복합사업 (project_jeungsan4).md
+기존 각주 원본 매핑 없음	project_senior_seoul_2026	사업	서울 3개 자치구 고령자 매입임대 예비입주자 모집	갱신-rent · 모집-절차	design/문서/사업/서울 3개 자치구 고령자 매입임대 예비입주자 모집 (project_senior_seoul_2026).md
+기존 각주 원본 매핑 없음	receipt	업무	매입 접수	공개-매입절차 · 직제세칙-본사매입 · 직제세칙-주택매입팀	design/문서/업무/매입 접수 (receipt).md
+기존 각주 원본 매핑 없음	record	자료	2026-88 매입임대 사업내역서	매입임대-개요	design/문서/자료/2026-88 매입임대 사업내역서 (record).md
+기존 각주 원본 매핑 없음	report	자료	2026년 주거복지본부 업무계획	주거복지-계약실적 · 주거복지-업무계획 · 추진계획	design/문서/자료/2026년 주거복지본부 업무계획 (report).md
+기존 각주 원본 매핑 없음	rule_115	규정	주택임대규정 시행세칙	source_rule_115 · 갱신-lease_detail · 갱신-w26	design/문서/규정/주택임대규정 시행세칙 (rule_115).md
+기존 각주 원본 매핑 없음	rule_151	규정	사규관리규정	rule_151-원문-5 · rule_151-원문-5-7 · rule_151-원문-7-8-10 · source_rule_151	design/문서/규정/사규관리규정 (rule_151).md
+기존 각주 원본 매핑 없음	rule_172	규정	연구개발업무규정	rule_172-원문-3 · rule_172-원문-4 · rule_172-원문-6 · source_rule_172	design/문서/규정/연구개발업무규정 (rule_172).md
+기존 각주 원본 매핑 없음	rule_214	규정	계약사무 시행세칙	rule_214-원문-2-3 · rule_214-원문-3 · rule_214-원문-4 · source_rule_214	design/문서/규정/계약사무 시행세칙 (rule_214).md
+기존 각주 원본 매핑 없음	rule_248	규정	용지규정 시행세칙	rule_248-원문-11 · rule_248-원문-6-7 · source_rule_248	design/문서/규정/용지규정 시행세칙 (rule_248).md
+기존 각주 원본 매핑 없음	rule_259	규정	회계기준 시행세칙	rule_259-원문-10 · rule_259-원문-9 · source_rule_259	design/문서/규정/회계기준 시행세칙 (rule_259).md
+기존 각주 원본 매핑 없음	rule_262	규정	주택관리규정 시행세칙	갱신-manage_detail	design/문서/규정/주택관리규정 시행세칙 (rule_262).md
+기존 각주 원본 매핑 없음	rule_263	규정	주택분양규정 시행세칙	rule_263-원문-22-23 · rule_263-원문-23 · rule_263-원문-24-25 · source_rule_263	design/문서/규정/주택분양규정 시행세칙 (rule_263).md
+기존 각주 원본 매핑 없음	rule_273	규정	개발사업규정 시행세칙	rule_273-원문-11 · rule_273-원문-12-13 · rule_273-원문-8 · source_rule_273	design/문서/규정/개발사업규정 시행세칙 (rule_273).md
+기존 각주 원본 매핑 없음	rule_284	규정	감사기준 시행세칙	rule_284-원문-11 · rule_284-원문-6-7 · rule_284-원문-7 · source_rule_284 · 감사위원회-업무위임	design/문서/규정/감사기준 시행세칙 (rule_284).md
+기존 각주 원본 매핑 없음	rule_285	규정	채용시행세칙	rule_285-원문-7-9 · rule_285-원문-9 · rule_285-원문-9-11 · source_rule_285	design/문서/규정/채용시행세칙 (rule_285).md
+기존 각주 원본 매핑 없음	rule_301	규정	안전보건관리규정	rule_301-원문-3-4 · rule_301-원문-5 · rule_301-원문-5-6 · source_rule_301	design/문서/규정/안전보건관리규정 (rule_301).md
+기존 각주 원본 매핑 없음	rule_310	규정	용지규정	rule_310-원문-18 · rule_310-원문-20 · source_rule_310	design/문서/규정/용지규정 (rule_310).md
+기존 각주 원본 매핑 없음	rule_319	규정	이사회운영규정	rule_319-원문-10 · rule_319-원문-13 · rule_319-원문-7 · source_rule_319	design/문서/규정/이사회운영규정 (rule_319).md
+기존 각주 원본 매핑 없음	rule_32	규정	주택임대규정	rule_32-원문-1 · 갱신-lease · 갱신-manage · 주택임대규정-전문	design/문서/규정/주택임대규정 (rule_32).md
+기존 각주 원본 매핑 없음	rule_321	규정	토지업무규정	rule_321-원문-7 · rule_321-원문-8 · rule_321-원문-8-9 · source_rule_321	design/문서/규정/토지업무규정 (rule_321).md
+기존 각주 원본 매핑 없음	rule_325	규정	토지공급기준	rule_325-원문-7 · rule_325-원문-9 · rule_325-원문-9-10 · source_rule_325	design/문서/규정/토지공급기준 (rule_325).md
+기존 각주 원본 매핑 없음	rule_326	규정	경영계획 및 관리에 관한 규정	rule_326-원문-10 · rule_326-원문-6 · rule_326-원문-7 · rule_326-원문-8 · source_rule_326	design/문서/규정/경영계획 및 관리에 관한 규정 (rule_326).md
+기존 각주 원본 매핑 없음	rule_328	규정	주택분양규정	rule_328-원문-11 · rule_328-원문-12 · source_rule_328	design/문서/규정/주택분양규정 (rule_328).md
+기존 각주 원본 매핑 없음	rule_329	규정	문서규정	rule_329-원문-13 · rule_329-원문-15-16 · rule_329-원문-16 · source_rule_329	design/문서/규정/문서규정 (rule_329).md
+기존 각주 원본 매핑 없음	rule_332	규정	개발사업규정	개발사업규정-계획 · 개발사업규정-단지발주 · 개발사업규정-시행 · 개발사업규정-용역 · 개발사업규정-조사설계 · 개발사업규정-주택계획 · 개발사업규정-주택발주 · 개발사업규정-주택설계 · 개발사업규정-준공 · 개발사업규정-총칙 · 개발사업규정-현장	design/문서/규정/개발사업규정 (rule_332).md
+기존 각주 원본 매핑 없음	rule_333	규정	민원 처리 및 정보공개 규정	rule_333-원문-13-14 · rule_333-원문-16 · rule_333-원문-16-17 · source_rule_333	design/문서/규정/민원 처리 및 정보공개 규정 (rule_333).md
+기존 각주 원본 매핑 없음	rule_335	규정	경영심의회 운영규정	rule_335-원문-6-7 · rule_335-원문-8 · source_rule_335	design/문서/규정/경영심의회 운영규정 (rule_335).md
+기존 각주 원본 매핑 없음	rule_337	규정	주택관리규정	갱신-manage · 갱신-manage_detail	design/문서/규정/주택관리규정 (rule_337).md
+기존 각주 원본 매핑 없음	rule_339	규정	데이터관리 규정	rule_339-원문-7 · rule_339-원문-8 · rule_339-원문-9 · source_rule_339	design/문서/규정/데이터관리 규정 (rule_339).md
+기존 각주 원본 매핑 없음	rule_343	규정	소송업무규정	rule_343-원문-15 · rule_343-원문-16 · rule_343-원문-19 · source_rule_343	design/문서/규정/소송업무규정 (rule_343).md
+기존 각주 원본 매핑 없음	rule_344	규정	교육훈련규정	rule_344-원문-11 · rule_344-원문-12 · rule_344-원문-13 · source_rule_344	design/문서/규정/교육훈련규정 (rule_344).md
+기존 각주 원본 매핑 없음	rule_349	규정	감사위원회 운영규정	rule_349-원문-10 · rule_349-원문-4 · rule_349-원문-6-7 · rule_349-원문-7 · source_rule_349	design/문서/규정/감사위원회 운영규정 (rule_349).md
+기존 각주 원본 매핑 없음	rule_351	규정	정보화업무규정	rule_351-원문-10 · rule_351-원문-6-8 · source_rule_351	design/문서/규정/정보화업무규정 (rule_351).md
+기존 각주 원본 매핑 없음	rule_352	규정	물품관리규정	rule_352-원문-33-34 · rule_352-원문-35 · rule_352-원문-36 · source_rule_352	design/문서/규정/물품관리규정 (rule_352).md
+기존 각주 원본 매핑 없음	rule_353	규정	기록물관리규정	rule_353-원문-11 · rule_353-원문-11-12 · rule_353-원문-8 · source_rule_353	design/문서/규정/기록물관리규정 (rule_353).md
+기존 각주 원본 매핑 없음	rule_356	규정	인사규정	rule_356-원문-10 · rule_356-원문-7 · rule_356-원문-7-8 · source_rule_356	design/문서/규정/인사규정 (rule_356).md
+기존 각주 원본 매핑 없음	rule_360	규정	취업규칙	rule_360-원문-10-11 · rule_360-원문-14 · rule_360-원문-16 · source_rule_360	design/문서/규정/취업규칙 (rule_360).md
+기존 각주 원본 매핑 없음	rule_361	규정	직제규정	rule_361-원문-2-4 · rule_361-원문-4-5 · rule_361-원문-5 · 직제규정-기구 · 직제규정-시행 · 직제규정-총칙	design/문서/규정/직제규정 (rule_361).md
+기존 각주 원본 매핑 없음	rule_362	규정	사옥관리규정	rule_362-원문-16 · rule_362-원문-17 · rule_362-원문-9-10 · source_rule_362	design/문서/규정/사옥관리규정 (rule_362).md
+기존 각주 원본 매핑 없음	rule_public_accounting_standard	규정	공기업·준정부기관 회계기준	LH회계기준-근거 · 회계기준-본문	design/문서/규정/공기업·준정부기관 회계기준 (rule_public_accounting_standard).md
+기존 각주 원본 매핑 없음	seoul	조직	서울지역본부	서울지역본부-소개	design/문서/조직/서울지역본부 (seoul).md
+기존 각주 원본 매핑 없음	sun	사업	울산선바위 공공주택지구 조성사업	선바위-승인고시 · 울산단지조성1팀 · 울산보상판매팀 · 울산선바위-개요 · 울산시-추진현황	design/문서/사업/울산선바위 공공주택지구 조성사업 (sun).md
+기존 각주 원본 매핑 없음	survey	업무	현장실태조사	공개-매입절차 · 직제세칙-주택매입팀	design/문서/업무/현장실태조사 (survey).md
+기존 각주 원본 매핑 없음	team	조직	주택매입팀	서울조직도 · 직제세칙-주택매입계획팀 · 직제세칙-주택매입팀	design/문서/조직/주택매입팀 (team).md
+기존 각주 원본 매핑 없음	term	용어	매입임대주택	고령자-공고 · 매입임대-개요	design/문서/용어/매입임대주택 (term).md
+기존 각주 원본 매핑 없음	us	조직	울산사업본부	울산단지조성1팀 · 조성팀-원문 · 조직도-담당업무 · 주택팀-원문	design/문서/조직/울산사업본부 (us).md
+기존 각주 원본 매핑 없음	usTeam	조직	단지조성1팀	울산단지조성1팀 · 조직도-담당업무	design/문서/조직/단지조성1팀 (usTeam).md
+기존 각주 원본 매핑 없음	wirye	사업	위례 택지개발지구	위례-개요 · 위례-계획변경 · 위례사업팀	design/문서/사업/위례 택지개발지구 (wirye).md
+기존 각주 원본 매핑 없음	wiryeTeam	조직	위례사업팀	위례사업팀 · 조직도-담당업무	design/문서/조직/위례사업팀 (wiryeTeam).md
+기존 각주 원본 매핑 없음	work_apt_dispute_mediation	업무	공동주택관리 분쟁조정 지원	갱신-w26 · 직제-분쟁	design/문서/업무/공동주택관리 분쟁조정 지원 (work_apt_dispute_mediation).md
+기존 각주 원본 매핑 없음	work_bidding	업무	공사·용역 입찰·계약	source_work_open_data · 추진계획	design/문서/업무/공사·용역 입찰·계약 (work_bidding).md
+기존 각주 원본 매핑 없음	work_bim	업무	단지 건설 BIM 기준 관리	source_work_quality · 직제-BIM	design/문서/업무/단지 건설 BIM 기준 관리 (work_bim).md
+기존 각주 원본 매핑 없음	work_built_rental_waitlist	업무	건설임대 대기자 통합관리	갱신-w26 · 갱신-wplan · 추진계획	design/문서/업무/건설임대 대기자 통합관리 (work_built_rental_waitlist).md
+기존 각주 원본 매핑 없음	work_buy_new_agreement	업무	신축매입약정	갱신-w26 · 갱신-wplan · 공개-약정 · 추진계획	design/문서/업무/신축매입약정 (work_buy_new_agreement).md
+기존 각주 원본 매핑 없음	work_buy_stock_survey	업무	매입임대주택 재고조사	갱신-wplan	design/문서/업무/매입임대주택 재고조사 (work_buy_stock_survey).md
+기존 각주 원본 매핑 없음	work_design_review	업무	실시설계 검증	source_work_rental_design · 갱신-h26 · 갱신-hplan	design/문서/업무/실시설계 검증 (work_design_review).md
+기존 각주 원본 매핑 없음	work_housing_structure_review	업무	공공주택 구조검증	갱신-h26 · 추진계획	design/문서/업무/공공주택 구조검증 (work_housing_structure_review).md
+기존 각주 원본 매핑 없음	work_landscape	업무	신도시 조경 설계·발주	source_work_site · 직제-조경	design/문서/업무/신도시 조경 설계·발주 (work_landscape).md
+기존 각주 원본 매핑 없음	work_lease_fraud_support	업무	전세사기 피해자 주거지원	갱신-w26 · 갱신-wplan · 추진계획	design/문서/업무/전세사기 피해자 주거지원 (work_lease_fraud_support).md
+기존 각주 원본 매핑 없음	work_lease_rental_ops	업무	전세임대 공급·운영	갱신-w26 · 갱신-wplan · 추진계획	design/문서/업무/전세임대 공급·운영 (work_lease_rental_ops).md
+기존 각주 원본 매핑 없음	work_open_data	업무	공공데이터 개방	source_work_open_data · 직제시행세칙-286-199	design/문서/업무/공공데이터 개방 (work_open_data).md
+기존 각주 원본 매핑 없음	work_quality	업무	단지 품질·안전 점검	source_work_quality · 추진계획	design/문서/업무/단지 품질·안전 점검 (work_quality).md
+기존 각주 원본 매핑 없음	work_relocation	업무	노후계획도시 이주대책	source_work_relocation · 직제-이주	design/문서/업무/노후계획도시 이주대책 (work_relocation).md
+기존 각주 원본 매핑 없음	work_rental_design	업무	공공임대 사업승인·설계	source_work_rental_design · 갱신-h26	design/문서/업무/공공임대 사업승인·설계 (work_rental_design).md
+기존 각주 원본 매핑 없음	work_rental_facility_improvement	업무	노후임대 시설개선	갱신-w26 · 갱신-wplan · 추진계획	design/문서/업무/노후임대 시설개선 (work_rental_facility_improvement).md
+기존 각주 원본 매핑 없음	work_rental_longterm_repair	업무	임대주택 장기수선계획 관리	갱신-manage · 갱신-manage_detail · 갱신-w26	design/문서/업무/임대주택 장기수선계획 관리 (work_rental_longterm_repair).md
+기존 각주 원본 매핑 없음	work_sale_approval_design	업무	공공분양 사업승인·설계	갱신-h26 · 추진계획	design/문서/업무/공공분양 사업승인·설계 (work_sale_approval_design).md
+기존 각주 원본 매핑 없음	work_senior_rental_selection	업무	고령자 매입임대 예비입주자 모집	갱신-rent · 갱신-w26	design/문서/업무/고령자 매입임대 예비입주자 모집 (work_senior_rental_selection).md
+기존 각주 원본 매핑 없음	work_site	업무	신도시 후보지 선정	source_work_site · 추진계획	design/문서/업무/신도시 후보지 선정 (work_site).md
+기존 각주 원본 매핑 없음	work_specialized_housing	업무	수요맞춤 특화주택 기획	갱신-h26 · 갱신-hplan · 추진계획	design/문서/업무/수요맞춤 특화주택 기획 (work_specialized_housing).md
+기존 각주 원본 매핑 없음	work_transport	업무	광역교통개선대책	source_work_site · 추진계획	design/문서/업무/광역교통개선대책 (work_transport).md
+기존 각주 원본 매핑 없음	ws	사업	남양주왕숙 공공주택지구	보상1팀 · 왕숙-개요 · 왕숙2-구분	design/문서/사업/남양주왕숙 공공주택지구 (ws).md
+기존 각주 원본 매핑 없음	ws2	사업	남양주왕숙2 공공주택지구	보상2팀 · 왕숙-구분 · 왕숙2-개요	design/문서/사업/남양주왕숙2 공공주택지구 (ws2).md
+기존 각주 원본 매핑 일부 없음	house_100578_04	사업	충남도청이전도시 RH15 공동주택 건설	소재지	design/문서/사업/충남도청이전도시 RH15 공동주택 건설 (house_100578_04).md
+기존 각주 원본 매핑 일부 없음	org_0034564	조직	안전관리단	보완-근거	design/문서/조직/안전관리단 (org_0034564).md
+기존 각주 원본 매핑 일부 없음	org_0036364	조직	단지사업2팀	보완-근거	design/문서/조직/단지사업2팀 (org_0036364).md
+기존 각주 원본 매핑 일부 없음	org_0036430	조직	보상판매팀	보완-근거	design/문서/조직/보상판매팀 (org_0036430).md
+기존 각주 원본 매핑 일부 없음	org_0036440	조직	주택판매1팀	보완-근거	design/문서/조직/주택판매1팀 (org_0036440).md
+기존 각주 원본 매핑 일부 없음	org_0036470	조직	주택사업팀	보완-근거	design/문서/조직/주택사업팀 (org_0036470).md
+기존 각주 원본 매핑 일부 없음	org_0036471	조직	주택품질팀	보완-근거	design/문서/조직/주택품질팀 (org_0036471).md
+기존 각주 원본 매핑 일부 없음	org_0036570	조직	안전관리단	보완-근거	design/문서/조직/안전관리단 (org_0036570).md
+기존 각주 원본 매핑 일부 없음	org_0036652	조직	안전관리단	보완-근거	design/문서/조직/안전관리단 (org_0036652).md
+기존 각주 원본 매핑 일부 없음	org_0037126	조직	매입품질관리팀	보완-근거	design/문서/조직/매입품질관리팀 (org_0037126).md
+기존 각주 원본 매핑 일부 없음	org_0037289	조직	서리풀보상팀	보완-근거	design/문서/조직/서리풀보상팀 (org_0037289).md
+기존 각주 원본 매핑 일부 없음	org_0037322	조직	분양주택관리팀	보완-근거	design/문서/조직/분양주택관리팀 (org_0037322).md
+기존 각주 원본 매핑 일부 없음	org_037149	조직	보상판매팀	보완-근거	design/문서/조직/보상판매팀 (org_037149).md
+기존 각주 원본 매핑 일부 없음	rule	규정	직제규정 시행세칙	rule-원문-12-13 · rule-원문-13 · rule-원문-14	design/문서/규정/직제규정 시행세칙 (rule).md
+시행세칙 상위 문서 확인 필요	rule_280	규정	보안업무 시행세칙	상위 문서 ID 없음	design/문서/규정/보안업무 시행세칙 (rule_280).md

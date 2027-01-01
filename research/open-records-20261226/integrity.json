@@ -1,0 +1,25 @@
+{
+  "checks": "통과",
+  "counts": {
+    "files": 109267,
+    "bytes": 525656768,
+    "portalOriginals": 10156,
+    "xlsAdditional": 2,
+    "xlsMatches": 4017,
+    "portalOverlap": 10156,
+    "generalDistinct": 5446793,
+    "portalOriginalOnly": 0,
+    "union": 5446795
+  },
+  "generalByYear": {
+    "2024": 1778144,
+    "2025": 1796394,
+    "2026": 1872255
+  },
+  "first": "20240101",
+  "last": "20261225",
+  "monthCount": 36,
+  "generalUnits": 695,
+  "portalFileSetSHA256": "08c573b98f75a96c42f7f122b07c1154d1af3d6ce0c3c825a54b3fafc0dea45c",
+  "xls2024SHA256": "0bac87fa90c2f4d1255a06ed2c664a19469391c4d085c5b94606dab0d8ad39cf"
+}

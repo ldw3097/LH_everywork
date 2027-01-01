@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LH 업무백과 · 업무 누락 검토</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1e3045;background:#f7f9fc;font:15px/1.63 -apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1180px;margin:auto;padding:38px 26px 65px}header,nav,section,footer,.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{border-top:4px solid #0061ad;padding:14px 0;font-size:14px}header b{color:#0061ad}header span,section small,footer{color:#586d83}header span{margin-left:auto}h1{font-size:clamp(24px,4vw,34px);letter-spacing:-.045em;margin:10px 0 3px}h2{font-size:20px;margin:28px 0 8px}p{margin:6px 0 12px}small{font-size:13px}a{color:#075ead;text-decoration:none}a:hover{text-decoration:underline}
+section{margin:20px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#e2e8ef;border:1px solid #dce5ee;border-radius:12px;overflow:hidden;align-items:stretch}
+section div{background:white;padding:16px 20px}section strong{display:block;font-weight:720;font-size:30px;letter-spacing:-.04em}section div:first-child{background:#123657;color:#fff}section div:first-child small{color:#cbdbe9}
+details>summary{cursor:pointer;color:#0c4d80;font-weight:620}details[open]>summary{margin-bottom:8px}aside{padding:13px 18px;background:#eaf1f8;border-radius:10px}nav{margin:30px 0 10px;border-bottom:1px solid #ccd7e4}button,select,input{font:inherit;color:inherit;border:1px solid #ccd7e4;border-radius:7px;background:white;padding:6px 10px;cursor:pointer}nav button{padding:8px 4px;border:none;border-radius:0;background:transparent;border-bottom:3px solid transparent;font-size:18px;font-weight:650}nav button[aria-pressed=true]{color:#005ca6;border-bottom-color:currentColor}.bar{gap:7px;margin:15px 0 12px}.bar button[aria-pressed=true]{background:#123657;border-color:#123657;color:white}input{cursor:text;min-width:190px;flex:1}#table,.scroll{overflow-x:auto;border:1px solid #dce5ee;border-radius:10px;background:white}table{width:100%;border-collapse:collapse;min-width:740px;text-align:left;font-size:14px}td,th{padding:13px 14px;vertical-align:top;border-bottom:1px solid #e4ebf2}th{color:#42596e;background:#eff4f9}tr:last-child td{border:none}tr:hover td{background:#fafcfe}.num{text-align:right;white-space:nowrap}td small,#note,#size{display:block;color:#54697f;font-size:13px}td small{margin-top:4px}code{font-size:12px;color:#41566b;display:block;word-break:break-all;margin:4px 0}td span{display:inline-block;background:#eef2f5;padding:2px 8px;border-radius:5px;font-size:13px;white-space:nowrap}span.누락후보{color:#953f1a;background:#fff1e5}span.부분대응,span.본문보강{color:#095571;background:#e7f4f8}span.대응{color:#18694d;background:#e2f4ec}#size{margin-bottom:8px}footer{font-size:13px;margin-top:25px}#counts{display:flex;gap:5px;flex-wrap:wrap}h3{font-size:16px;margin:15px 0 6px}table.compact{min-width:490px}.compact td,.compact th{padding:7px 14px}.compact th:not(:first-child),.compact td:not(:first-child){text-align:right}
+@media(max-width:820px){section{grid-template-columns:repeat(2,1fr)}section div{padding:12px}main{padding:18px 14px}header span{margin:0}nav button{font-size:16px}section strong{font-size:24px}}
+</style>
+<main>
+<header><b>LH　업무백과</b>자료 검토<span id="stamp"></span></header>
+<h1>공개 기록에서 찾은 업무 문서의 빈틈</h1>
+<p id="scope"></p><section id="cards"></section>
+<p id="overall"></p><aside><details id="method"><summary>연도별 확보 범위와 판정 기준</summary><div id="years"></div><p id="methodtext"></p><details><summary>월별 수량 확인</summary><div id="months"></div></details></details></aside>
+<p id="impact"></p><nav><button id="tasks">세부 절차</button><button id="unit">단위업무명</button></nav>
+<p id="note"></p>
+<div class="bar"><div id="counts"></div><select aria-label="분야" id="group"></select><input id="q" type="search" placeholder="업무명, 문서, 검색어" aria-label="검토 내용 검색"></div>
+<div id="size" aria-live="polite"></div><div id="table"></div>
+<footer><a href="https://www.lh.or.kr/user/openInfo/list.do?mid=a10104000000">LH 정보목록 ↗</a><a href="https://www.lh.or.kr/user/orginlInfo/list.do?mid=a10104020000">LH 원문정보목록 ↗</a><a href="../../sources/lh-public/open-records-20261226/bulk/progress.json">수집 상태</a><a href="integrity.json">원본 검증 결과</a><a href="analysis.json">절차 분석 JSON</a><a href="units.json">단위업무명 대조 JSON</a></footer>
+</main>
+<script>
+const {audit:a,units,created}=/*DATA*/null;
+const $=s=>document.getElementById(s), F=n=>Number(n||0).toLocaleString('ko-KR'), esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'), t=a.totals, c=a.classification, extra=Object.values(a.extra).reduce((x,y)=>x+y,0), ready=a.mode==='전량';
+$('stamp').textContent='기록 범위 2024.01.01 – 2026.12.26　·　분석 '+created+' KST';
+$('scope').textContent='업무백과 '+a.release+'의 업무 문서 '+F(a.workCount)+'건과 비교했다. '+(ready?'두 목록의 포털 검색 결과를 전량 대조했다.':'일반 정보목록은 '+F(t.general)+'건 중 '+F(t.loaded)+'건을 대조한 중간 결과이다. 일부 기간에 더 많은 기록이 포함돼 있다.')+' 원문정보목록은 36개월의 검색 결과를 모두 반영했다.';
+$('cards').innerHTML=[['세부 절차 누락 후보',F(c.누락후보)+'개','검토 대상 '+F(a.cases.length)+'개 중'],['기존 문서 보강',F(c.본문보강)+'개','기존 대응 '+F(c.대응)+'개 · 보류 '+F(c.판단보류)+'개'],['일반 정보목록 대조',F(t.loaded)+'건', (t.loaded/t.general*100).toFixed(2)+'% · '+a.mode],['원문정보목록 대조',F(t.original+extra)+'건','포털 '+F(t.original)+'건 + 엑셀 '+extra+'건']].map(([x,y,z])=>'<div>'+x+'<strong>'+y+'</strong><small>'+z+'</small></div>').join('');
+const us=a.unitStatus;
+$('overall').innerHTML='<b>단위업무명 '+F(a.units)+'개</b> 중 '+F(us.대응)+'개는 기존 문서가 다루고, '+F(us.부분대응)+'개는 일부만 다룬다. 누락 후보는 '+F(us.누락후보)+'개, 판단 보류는 '+F(us.판단보류)+'개이다.'+(us.미검토?' 미검토 '+F(us.미검토)+'개가 남았다.':'')+' 같은 업무가 세부 절차에도 나타날 수 있어 두 표의 수치는 합산하지 않는다.';
+let yr={};for(const [month,obj] of Object.entries(a.monthcounts)){let key=month.slice(0,4);yr[key]??={};for(const k in obj)yr[key][k]=(yr[key][k]||0)+obj[k]}
+function totals(rows){return '<div class="scroll"><table class="compact"><thead><tr><th>기간</th><th>일반 검색 결과</th><th>일반 대조</th><th>원문 목록 대조 · 포털</th></tr></thead><tbody>'+Object.entries(rows).map(([k,v])=>'<tr><td>'+k+'</td><td>'+F(v.general)+'</td><td>'+F(v.loaded)+'</td><td>'+F(v.original)+'</td></tr>').join('')+'</tbody></table></div>'}
+$('years').innerHTML=totals({...yr,합계:t});$('months').innerHTML=totals(a.monthcounts);
+$('methodtext').innerHTML='일반 목록은 월별 건수와 '+a.windows+'개 세부 기간의 합계를 대조했다. 원문정보목록은 제목과 메타데이터를 사용했다. LH 홈페이지 연결이 지연돼 2025·2026년은 포털에서 확보했으며 연도별 엑셀과의 차이는 확인하지 못했다. 2024년 LH 엑셀 '+F(a.raw2024)+'건 중 포털 원문정보목록과 생성번호가 겹치지 않는 '+extra+'건을 추가했다. 두 목록 간 중복 '+F(t.overlap)+'건을 제외한 '+F(t.unique)+'건 중 빈 제목과 출장비 제목 '+F(t.excluded)+'건을 제외하고 '+F(t.unique-t.excluded)+'건의 제목에서 세부 절차를 찾았다. 단위업무명 집계는 제목을 제외하기 전의 자료를 썼다.<br><br>누락 후보는 서로 다른 두 달 이상에 나타난 절차 중 기존 업무 본문에서 해당 처리를 찾기 힘든 경우이다. 같은 문서 제목이 여러 절차와 일치할 수 있다. 제목만으로 담당 부서, 세부 방법, 현재 효력을 확정할 수 없다. 업무명을 펼치면 관련 문서와 대조한 이유, 원본 폴더 기준의 파일 위치와 행 번호를 확인할 수 있다.';
+if(t.gapRecords!=null) $('impact').innerHTML='<b>누락 후보와 일치한 기록은 '+F(t.gapRecords)+'건</b>이다. 제목 대조 대상 '+F(t.unique-t.excluded)+'건의 '+(100*t.gapRecords/(t.unique-t.excluded)).toFixed(2)+'%이다. 둘 이상의 누락 후보에 일치한 기록은 한 번만 셌다. 이 비율은 반복 기록이 많은 업무의 영향을 받으며, 업무 문서의 누락률을 뜻하지 않는다.';
+let mode=0,filter='누락후보';const data=()=>mode?units:a.cases;
+$('group').innerHTML=['전체 분야',...new Set(a.cases.map(x=>x.group))].map((s,i)=>'<option value="'+(i?esc(s):'')+'">'+esc(s)+'</option>').join('');
+function update(){
+ $('tasks').setAttribute('aria-pressed',mode===0);$('unit').setAttribute('aria-pressed',mode===1);$('group').hidden=!!mode;
+ $('note').textContent=mode?'포털에 수록된 단위업무명을 기존 업무와 의미별로 대조했다. 업무가 분명히 대응하면 대응, 일부만 확인되면 부분대응, 고유 업무를 찾기 어려우면 누락후보, 범위가 불분명하면 판단보류로 표시했다. 새로 수집한 명칭 중 대조 전인 항목은 미검토로 표시했다. 이름이 다른 같은 업무도 있다. 세부 절차와 겹칠 수 있어 두 표의 후보 수는 합산하지 않는다.':'기록 제목에서 선별한 절차별로 집계했다. 제목이 일치한 기록 건수는 실제 업무 수행 횟수와 다를 수 있다. 전사 누락률로 환산할 수 없다.';
+ const list=data(), cats=mode?a.unitStatus:c;
+ $('counts').innerHTML=['누락후보','본문보강','부분대응','대응','판단보류','미검토','전체'].filter(k=>k==='전체'||cats[k]).map(k=>'<button aria-pressed="'+(filter===k)+'" data-kind="'+k+'">'+k+' '+F(k==='전체'?list.length:cats[k])+'</button>').join('');
+ draw()
+}
+const text=v=>v.toLowerCase().replace(/\s+/g,'');
+function row(x){
+ const doc=x.id?'<a target="_blank" rel="noopener" href="../../design/탐색-예시.html?doc='+encodeURIComponent(x.id)+'">'+esc(x.related)+'</a>':'—';
+ const hits=mode?'명칭 포함 문서 '+F(x.titleCount)+'건(제목·별칭), '+F(x.bodyCount)+'건(본문 포함)':Object.entries(x.wordHits).map(([k,v])=>esc(k)+' '+F(v.title)+' / '+F(v.all)+'건').join(' · ')+' (제목·별칭 / 본문 포함)';
+ const counts=Object.entries(x.sources).map(([k,v])=>esc(k)+' '+F(v)+'건').join(' · ')+(x.years?'<br>'+Object.entries(x.years).map(([k,v])=>esc(k)+'년 '+F(v)+'건').join(' · '):'');
+ return '<tr><td><span class="'+esc(x.status)+'">'+esc(x.status)+'</span></td><td><details><summary>'+esc(x.name)+'</summary>'+esc(x.reason||'기존 문서와 의미 대조 전이다.')+'<small>'+hits+'</small><small>'+counts+'</small>'+x.evidence.map(v=>'<code>'+esc(v)+'</code>').join('')+'</details>'+(mode?'':'<small>'+esc(x.group)+'</small>')+'</td><td class="num">'+F(x.n??x.count)+'</td><td class="num">'+F(x.months)+'</td><td>'+doc+'</td></tr>'
+}
+function draw(){
+ const q=text($('q').value),g=$('group').value;
+ const xs=data().filter(x=>(filter==='전체'||filter===x.status)&&(mode||!g||g===x.group)&&text([x.name,x.related,x.check,x.reason,x.group].join(' ')).includes(q)).sort((x,y)=>y.months-x.months||(y.n??y.count)-(x.n??x.count));
+ $('size').textContent='총 '+F(xs.length)+'개　·　등장한 월 수가 많은 순서　·　이름을 누르면 판정 근거가 열린다.';
+ $('table').innerHTML='<table><thead><tr><th>판정</th><th style="width:42%">'+(mode?'단위업무명':'세부 절차')+'</th><th class="num">기록 수</th><th class="num">월 수</th><th>가까운 기존 업무</th></tr></thead><tbody>'+ (xs.map(row).join('')||'<tr><td colspan="5">조건에 맞는 항목이 없다.</td></tr>')+'</tbody></table>'
+}
+$('counts').onclick=e=>{if(e.target.dataset.kind){filter=e.target.dataset.kind;update()}};
+$('q').oninput=$('group').onchange=draw;
+function swap(i){mode=i;filter=(i?a.unitStatus:c).누락후보?'누락후보':'전체';$('q').value=$('group').value='';update()}
+$('tasks').onclick=()=>swap(0);$('unit').onclick=()=>swap(1);update()
+</script>
+</html>

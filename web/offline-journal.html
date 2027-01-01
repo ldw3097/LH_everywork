@@ -1,0 +1,58 @@
+<template id="journal-template">
+ <section id="journal-panel" aria-label="편집내역 폴더">
+  <button type="button" id="version-help" class="help-button" aria-label="버전 도움말" title="버전 도움말" aria-haspopup="dialog" aria-controls="journal-guide">?</button>
+  <div class="journal-folder">
+   <div class="journal-folder-description">
+    <h3 id="journal-setup-title">편집내역 파일을 저장할 폴더를 선택해주세요</h3>
+    <p id="journal-folder-status" role="status" hidden></p>
+   </div>
+   <div class="row">
+    <button id="journal-folder" type="button">폴더 선택</button>
+    <button id="journal-folder-refresh" type="button" hidden>다시 읽기</button>
+    <button id="journal-create" type="button" hidden>새 편집내역</button>
+    <button id="journal-cancel" type="button" hidden>취소</button>
+   </div>
+  </div>
+  <p id="journal-error" role="alert" hidden></p>
+ </section>
+</template>
+<dialog id="journal-deactivate" class="wiki-picker" aria-labelledby="deactivate-title" aria-describedby="deactivate-info">
+ <form method="dialog">
+  <h2 id="deactivate-title">편집내역을 비활성화하시겠습니까?</h2>
+  <div id="deactivate-info">
+   <strong id="deactivate-file"></strong>
+   <p>파일이 편집내역 폴더 안의 <b>‘비활성’ 폴더</b>로 이동합니다. 이 파일에 저장된 변경사항은 더 이상 적용되지 않습니다.</p>
+   <p id="deactivate-primary" hidden>메인 편집내역 지정도 해제됩니다.</p>
+   <p>다시 활성화하려면 파일을 원래 폴더로 옮긴 뒤 ‘다시 읽기’를 누르세요.</p>
+  </div>
+  <div class="line">
+   <button value="cancel" autofocus>취소</button>
+   <button value="deactivate">비활성</button>
+  </div>
+ </form>
+</dialog>
+
+<dialog id="journal-guide" class="help-dialog" aria-labelledby="journal-guide-title">
+ <form method="dialog"><h2 id="journal-guide-title">버전 도움말</h2><button autofocus>닫기</button></form>
+ <p class="guide-intro"><b>판</b>은 문서를 저장할 때마다 생기는 기록입니다. <b>편집내역</b>은 여러 문서의 판을 모은 파일입니다.</p>
+ <ol>
+  <li><b>폴더 선택</b>으로 편집내역 폴더를 연결합니다.</li>
+  <li><b>편집내역별</b>에서 파일을 고르면 수정한 문서가 보입니다.</li>
+  <li><b>문서별</b>에서 두 판을 고르고 <b>선택한 버전 비교</b>를 누릅니다.</li>
+ </ol>
+ <details>
+  <summary>저장할 파일 지정하기</summary>
+  <p>변경은 <b>메인</b> 파일에 저장됩니다. <b>새 편집내역</b>을 만들거나 기존 파일에서 <b>여기에 변경사항 저장</b>을 누릅니다.</p>
+ </details>
+ <details>
+  <summary>일부 반영, 편집 취소, 복원</summary>
+  <p><b>일부 반영</b>　비교 화면에서 <b>선택 → 선택한 변경으로 편집 → 적용</b>을 누릅니다.</p>
+  <p><b>편집 취소</b>　선택한 변경만 되돌립니다.</p>
+  <p><b>복원</b>　이전 판 전체를 새 판으로 저장합니다. 기존 기록은 남습니다.</p>
+ </details>
+ <details>
+  <summary>메인 해제와 비활성의 차이</summary>
+  <p><b>메인 해제</b>는 저장 대상 지정만 해제합니다.</p>
+  <p><b>비활성</b>은 파일을 ‘비활성’ 폴더로 옮기고 해당 변경을 제외합니다. 다시 쓰려면 원래 폴더로 옮긴 뒤 <b>다시 읽기</b>를 누릅니다.</p>
+ </details>
+</dialog>

@@ -1,0 +1,95 @@
+{
+  "rule": [
+    "work_org_staffing"
+  ],
+  "rule_105": [
+    "work_staff_welfare"
+  ],
+  "rule_151": [
+    "work_legal_review"
+  ],
+  "rule_17": [
+    "work_emergency_readiness"
+  ],
+  "rule_175": [
+    "work_global_development"
+  ],
+  "rule_214": [
+    "work_bidding"
+  ],
+  "rule_227": [
+    "work_employer_inventions"
+  ],
+  "rule_246": [
+    "work_staff_welfare"
+  ],
+  "rule_265": [
+    "work_org_staffing"
+  ],
+  "rule_27": [
+    "work_land_bank"
+  ],
+  "rule_274": [
+    "work_training_plan"
+  ],
+  "rule_281": [
+    "work_official_documents"
+  ],
+  "rule_284": [
+    "work_audit_planning"
+  ],
+  "rule_285": [
+    "work_employee_recruitment"
+  ],
+  "rule_301": [
+    "work_safety_planning"
+  ],
+  "rule_319": [
+    "work_board_management"
+  ],
+  "rule_325": [
+    "work_land_supply_strategy"
+  ],
+  "rule_327": [
+    "work_subsidiary_management"
+  ],
+  "rule_329": [
+    "work_official_documents"
+  ],
+  "rule_335": [
+    "work_board_management"
+  ],
+  "rule_34": [
+    "work_asset_management_company"
+  ],
+  "rule_343": [
+    "work_litigation_management"
+  ],
+  "rule_344": [
+    "work_training_plan"
+  ],
+  "rule_345": [
+    "work_open_innovation_management"
+  ],
+  "rule_349": [
+    "work_audit_planning"
+  ],
+  "rule_353": [
+    "work_official_documents"
+  ],
+  "rule_357": [
+    "work_compensation_employee"
+  ],
+  "rule_361": [
+    "work_org_staffing"
+  ],
+  "rule_362": [
+    "work_office_facilities"
+  ],
+  "rule_364": [
+    "work_compensation_employee"
+  ],
+  "rule_38": [
+    "work_neighborhood_improvement"
+  ]
+}

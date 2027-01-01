@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LH 지식백과</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/ui.css">
+<link rel="stylesheet" href="/editor.css">
+
+<script type="module" src="/ui.js"></script>
+</head>
+<body>
+<div hidden id="connection-error" role="alert" style="position:fixed;z-index:500;top:65px;left:50%;transform:translateX(-50%);background:white;padding:12px;box-shadow:0 2px 10px #0002;border-radius:8px"><span></span> <button>다시 불러오기</button></div>
+<header class="top">
+ <div class="head">
+  <div class="header-nav">
+   <button type="button" id="home" class="brand" aria-label="LH 지식백과 처음으로"><b>LH</b> 지식백과</button>
+   <nav class="menu" aria-label="주 메뉴">
+    <button id="explore" aria-pressed="true">트리</button>
+    <button id="wiki" aria-pressed="false">위키</button>
+    <button id="versions" disabled title="준비 중">버전</button>
+    <button disabled title="준비 중">AI</button>
+   </nav>
+  </div>
+  <span id="snapshot" hidden>기준일 <time id="snapshot-date"></time>
+   <button type="button" id="open-legal-notice" aria-haspopup="dialog" aria-controls="legal-notice">법적 고지</button>
+  </span>
+  <form id="search" role="search">
+   <input type="search" id="query" maxlength="160" placeholder="검색" enterkeyhint="search" autocomplete="off" aria-label="문서 검색" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="options">
+   <div id="options" hidden role="listbox" aria-label="관련 항목"></div>
+  </form>
+ </div>
+</header>
+<dialog id="server-version-guide" class="help-dialog" aria-labelledby="server-guide-title">
+ <form method="dialog"><h2 id="server-guide-title">버전 도움말</h2><button autofocus>닫기</button></form>
+ <p class="guide-intro">문서를 저장할 때마다 새 판이 생깁니다.</p>
+ <p><b>최근 변경</b>에서 문서명을 누르면 수정 기록이 열립니다. 내가 수정한 문서는 <b>내 기여</b>에서 확인합니다.</p>
+ <p><b>문서 역사</b>에서 두 판을 고르고 <b>선택한 버전 비교</b>를 누릅니다.</p>
+ <p>검토자는 <b>편집 취소</b>로 한 번의 변경만 되돌리거나 <b>복원</b>으로 이전 판 전체를 새 판으로 저장할 수 있습니다.</p>
+</dialog>
+<dialog id="markdown-help" class="help-dialog" aria-labelledby="help-title">
+ <form method="dialog" class="line"><h2 id="help-title">도움말</h2><button>닫기</button></form>
+ <h3>작성부터 저장까지</h3>
+ <p>제목은 제목 칸에, 본문은 짧은 개요부터 씁니다. <b>미리보기</b>로 확인한 뒤 <b>적용</b>을 눌러 저장합니다.</p>
+ <details>
+  <summary>소제목, 목록, 굵은 글씨</summary>
+  <pre>## 처리 절차
+
+- 신청서를 접수합니다.
+  - **필수 서류**를 확인합니다.</pre>
+  <p>문단은 한 줄 띄우고 하위 항목은 두 칸 들여씁니다.</p>
+ </details>
+ <details>
+  <summary>본문에 링크 넣기</summary>
+  <p>문구를 선택하고 우클릭 → <b>문서 링크 삽입</b>을 누릅니다. 단축키는 <kbd>Ctrl + K</kbd> 또는 <kbd>⌘ + K</kbd>입니다.</p>
+  <pre>[위례 택지개발지구](doc:wirye)</pre>
+ </details>
+ <details>
+  <summary>제목 아래에 문서 연결하기</summary>
+  <p><b>문서 연결 → 관계 추가</b>에서 문서를 고르고 ‘에서 담당함’처럼 관계를 적습니다. 현재 문서에만 표시됩니다.</p>
+ </details>
+ <details>
+  <summary>각주와 출처 달기</summary>
+  <p>문단 끝과 본문 아래에 같은 각주 표시를 씁니다.</p>
+  <pre>신청 기간은 공고문에 나와 있습니다.[^공고]
+
+## 각주
+
+[^공고]: 출처 — 기관명, 「공고명」, 발행일, 쪽수.</pre>
+ </details>
+ <details>
+  <summary>표 만들기와 셀 병합</summary>
+  <p>본문에서 우클릭 → <b>표 만들기</b>를 누릅니다. 행과 열 수를 정하고 <b>삽입</b>을 누릅니다.</p>
+  <pre>| 단계 | 내용 |
+| --- | --- |
+| 접수 | 서류 확인 |</pre>
+  <p>HTML 표에서 가로 병합은 <code>colspan</code>, 세로 병합은 <code>rowspan</code>을 씁니다.</p>
+ </details>
+ <details>
+  <summary>흐름도 그리기</summary>
+  <pre>```mermaid
+flowchart LR
+    A[접수] --&gt; B[검토] --&gt; C[결과 안내]
+```</pre>
+ </details>
+</dialog>
+<dialog id="table-dialog" class="wiki-picker" aria-labelledby="table-title">
+ <form method="dialog">
+  <strong id="table-title">표 만들기</strong>
+  <div class="line">
+   <label>행 수<input name="rows" type="number" value="3" min="1" max="500" required autofocus></label>
+   <label>열 수<input name="columns" type="number" value="3" min="1" max="100" required></label>
+  </div>
+  <small>첫 행은 열 제목입니다.</small>
+  <small id="table-intro" hidden>문서 첫머리에는 표 위에 ‘개요’가 추가됩니다. 삽입 후 개요를 작성합니다.</small>
+  <div class="line">
+   <button type="button" id="table-cancel">취소</button>
+   <button value="insert">삽입</button>
+  </div>
+ </form>
+</dialog>
+<dialog id="discard-dialog" class="wiki-picker" aria-labelledby="discard-question">
+ <form method="dialog">
+  <strong id="discard-question">적용하지 않은 변경 내용을 버리시겠습니까?</strong>
+  <div class="line">
+   <button value="cancel" autofocus>계속 편집</button>
+   <button value="discard">버리기</button>
+  </div>
+ </form>
+</dialog>
+<dialog id="restore-dialog" class="wiki-picker" aria-labelledby="restore-question">
+ <form method="dialog">
+  <strong id="restore-question">이 버전으로 복원하시겠습니까?</strong>
+  <div class="line">
+   <button value="cancel" autofocus>취소</button>
+   <button value="restore">복원</button>
+  </div>
+ </form>
+</dialog>
+<dialog id="legal-notice" aria-labelledby="legal-notice-title">
+ <form method="dialog">
+  <h2 id="legal-notice-title">법적 고지</h2>
+  <h3>자료의 성격</h3>
+  <p>지식백과는 공개자료를 정리한 업무 참고용 자료입니다. 수록된 설명은 LH의 공식 입장이나 유권해석을 대신하지 않습니다.</p>
+  <h3>업무에 적용하기 전</h3>
+  <p>화면의 기준일은 지식백과 자료를 점검한 날짜입니다. 실제 업무에 적용할 때는 해당 시점에 유효한 법령·사규 원문과 사실관계를 확인하세요.</p>
+  <h3>책임의 범위</h3>
+  <p>정보의 정확성과 완전성을 보장하지 않으며, 법령이 허용하는 범위에서 정보 이용으로 발생한 손해에 대해 책임을 지지 않습니다.</p>
+  <button type="submit">닫기</button>
+ </form>
+</dialog>
+<main class="reader-collapsed">
+ <section id="tree" aria-label="업무 트리">
+  <div id="viewport">
+   <div id="scene">
+    <svg id="wires" aria-hidden="true"></svg>
+    <nav id="branches" aria-label="구분과 하위 노드"></nav>
+   </div>
+  </div>
+  <div id="tree-overflow" role="group" hidden></div>
+  <div id="tree-menu" role="menu" aria-label="노드 작업" hidden>
+   <button type="button" id="create-child" role="menuitem">하위 문서 만들기</button>
+   <button type="button" id="tree-view-wiki" role="menuitem">위키에서 보기</button>
+  </div>
+  <div id="zoom-controls" role="group" aria-label="트리 배율">
+   <button type="button" id="zoom-out" aria-label="축소"></button>
+   <button type="button" id="zoom-in" aria-label="확대"></button>
+  </div>
+ </section>
+ <div id="reader-panel" hidden>
+  <div id="reader">
+   <div class="toolbar" id="reader-toolbar">
+    <aside id="contents" hidden>
+     <button type="button" id="toc-toggle" aria-controls="toc" aria-expanded="false" aria-label="목차" title="목차">
+      <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+       <path d="M4 6h.1M4 12h.1M4 18h.1M9 6h11M9 12h11M9 18h11"/>
+      </svg>
+     </button>
+     <nav id="toc" aria-label="문서 목차" hidden></nav>
+    </aside>
+    <nav id="wiki-history" class="history-controls" aria-label="위키 방문 기록" hidden>
+     <button type="button" id="wiki-back" aria-label="뒤로" title="뒤로" disabled><span aria-hidden="true">←</span></button>
+     <button type="button" id="wiki-forward" aria-label="앞으로" title="앞으로" disabled><span aria-hidden="true">→</span></button>
+    </nav>
+    <nav id="tree-history" class="history-controls" aria-label="트리 문서 방문 기록" hidden>
+     <button type="button" id="tree-back" aria-label="뒤로" title="뒤로" disabled><span aria-hidden="true">←</span></button>
+     <button type="button" id="tree-forward" aria-label="앞으로" title="앞으로" disabled><span aria-hidden="true">→</span></button>
+    </nav>
+    <div class="tools">
+     <span id="reason"></span>
+     <span hidden id="past-revision"></span>
+     <span class="version-actions">
+      <button hidden type="button" id="page-versions">버전</button>
+      <button hidden type="button" id="apply-version">이 버전 적용</button>
+     </span>
+     <button hidden id="edit-page">편집</button><button id="switch"></button>
+    </div>
+   </div>
+   <nav class="path" id="crumb" aria-label="문서 경로"></nav>
+   <p id="empty-reader" hidden>트리에서 문서를 선택하거나 상단에서 검색하세요.</p>
+   <article id="document"></article>
+  </div>
+ </div>
+ <button type="button" id="reader-toggle" aria-controls="reader-panel" aria-expanded="true" aria-label="문서 패널 접기" hidden>
+  <svg aria-hidden="true" width="34" height="80" viewBox="0 0 34 80">
+   <path class="tab-edge" d="M35 0 5 12Q1 13.6 1 18V62Q1 66.4 5 68L35 80"/>
+   <path class="tab-arrow" d="M20 34 14 40 20 46" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+ </button>
+</main>
+<section id="workbench" hidden aria-label="위키 작업 공간"></section>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>법령과 사례 찾기 · LH 업무백과</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#162f44;font:16px/1.65 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+header{background:#102d44;color:white;padding:20px 0 30px;border-top:5px solid #32c8b0}
+main,.inner{max-width:1080px;width:92%;margin:auto}header nav,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header a{color:#b6efe6}a{color:#075c78;text-decoration-thickness:1px;text-underline-offset:4px}
+nav,small,.muted{font-size:14px}h1{margin:28px 0 0;font-size:clamp(26px,4vw,38px);letter-spacing:-.04em}p{margin:6px 0 14px}header p{color:#d0dfe9}
+input,button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #c7d4df;border-radius:9px;background:white;padding:9px 15px}button:hover,a:hover{color:#027a6d}header a:hover{color:white}
+#query{width:100%;font-size:18px;color:#182e44;cursor:text;padding:15px 18px}
+#tabs{display:flex;flex-wrap:wrap;gap:7px;margin:24px 0 15px}#tabs button{font-size:14px;padding:7px 12px}#tabs [aria-pressed=true]{background:#0c605a;color:white;border-color:#0c605a}button span{font-size:.9em;margin-left:5px;opacity:.8}
+.muted,small{color:#516877} #matches{font-weight:700}#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,405px),1fr));gap:15px;margin:16px 0}
+article{background:white;border:1px solid #dce4eb;border-radius:12px;display:flex;flex-direction:column;padding:21px}article b{font-size:14px;color:#13675f}
+h2{margin:5px 0 6px;font-size:19px;line-height:1.5}h2 a{color:#123850;text-decoration:none}
+article p{color:#324c61;font-size:15px;white-space:pre-line;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+footer{border-top:1px solid #e2e9ee;margin-top:auto;padding-top:11px;font-size:14px}
+summary{cursor:pointer;color:#0a625c}details{font-size:14px;margin-bottom:10px}ol{padding-left:26px;max-height:240px;overflow:auto}li{margin:6px 0}
+#more{display:block;margin:14px auto}#more[hidden]{display:none}.note{border-top:1px solid #cbd9e4;margin:28px 0 48px;padding:16px 0}
+@media(max-width:600px){article{padding:15px} #tabs{gap:5px} #tabs button{padding:6px 9px}#query{font-size:16px}}
+</style>
+<header><div class="inner"><nav><strong>LH &nbsp; 업무백과</strong><a href="탐색-예시.html?doc=legal26_guide">업무별 길잡이 열기 ↗</a></nav>
+<h1>법령과 사례 찾기</h1><p>2026. 12. 25. 기준 &nbsp;·&nbsp; 자료 @@COUNT@@건 &nbsp;·&nbsp; 법령 조문 @@ART@@개</p>
+<input type="search" id="query" placeholder="예시  토지보상법 제45조, 주거이전비, 분양전환, 2025다219022" aria-label="법령명, 조문, 사건번호, 요약 검색"></div></header>
+<main>
+<nav id="tabs" aria-label="자료 유형"></nav>
+<div class="line"><div id="matches" aria-live="polite"></div><label><input type="checkbox" id="direct"> 한국토지주택공사 명칭이 있는 법령만</label><button id="reset">초기화</button></div>
+<div id="cards"></div><button id="more" hidden>결과 더 보기</button>
+<div class="note muted">원문에서 선별한 조문과 판단을 요약한 자료입니다. 개별 업무에 적용하기 전에는 해당 시점의 법령, 부칙과 사실관계를 확인하세요. 법령의 〔LH〕 표시는 공사 이름 또는 공사법 명칭이 포함된 조문입니다. 조문에 따라 공사의 역할과 적용 여부가 다릅니다.<p><a href="../research/lh-public-inventory/법령-통합목록-20261225.tsv">통합 목록</a>　<a href="../research/lh-public-inventory/한국토지주택공사-명시조문-20261225.tsv">공사명 포함 문단</a>　<a href="../research/lh-public-inventory/국토부-시행예정-20261225.tsv">국토부 시행 예정 목록</a></p></div>
+</main>
+<script>
+const data=/*INDEX*/;
+const get=id=>document.getElementById(id),q=get('query'),direct=get('direct'),cards=get('cards')
+const norm=s=>s.normalize('NFC').toLowerCase().replace(/[\sㆍ·「」,()]/g,'')
+const make=(tag,v)=>{const e=document.createElement(tag);e.textContent=v;return e}
+function link(to,txt){const e=make('a',txt);e.href=to;return e}
+const index=data.map(d=>[norm(d[5]+' '+d[8]),norm(d.slice(1,7).join(' ')+d[8]),norm(d[9].join(' '))])
+const labels=['전체',...new Set(data.map(d=>d[1]))],buttons=[]
+let selected='전체',shown=0,hits=[],tokens=[]
+for(const label of labels){const e=make('button',label);e.append(make('span',''));e.onclick=()=>{selected=label;if(label!=='법령')direct.checked=false;render()};buttons.push(e);get('tabs').append(e)}
+function more(){
+ const batch=hits.slice(shown,shown+20)
+ for(const [i] of batch){
+  const [key,cat,issuer,when,subject,title,intro,url,alias,arts,lh]=data[i]
+  const box=make('article',''),wiki='탐색-예시.html?doc='+key
+  box.append(make('b',cat+'  ·  '+subject))
+  const h=make('h2','');h.append(link(wiki,title));box.append(h)
+  if(when)box.append(make('small',(cat==='판례'?'':issuer+'   ·   ')+when))
+  box.append(make('p',intro))
+  if(arts.length){
+   const words=tokens.filter(t=>!index[i][0].includes(t)&&index[i][2].includes(t))
+   const subset=arts.filter(a=>(!direct.checked||a.includes('〔LH〕'))&&words.every(t=>norm(a).includes(t)))
+   const show=subset.length?subset:arts
+   const panel=make('details',''),list=make('ol','')
+   panel.append(make('summary',(subset.length&&words.length?'일치 조문 ':'조문 보기 ')+show.length+'개'),list)
+   function fill(){if(!list.childElementCount)for(const a of show)list.append(make('li',a))}
+   panel.ontoggle=fill
+   if((words.length||direct.checked)&&subset.length&&subset.length<=6){fill();panel.open=true}
+   box.append(panel)
+  }
+  const f=make('footer','');f.append(link(wiki,'업무백과에서 읽기 →'))
+  if(url){const a=link(url,'공식 원문 ↗');a.target='_blank';a.rel='noopener noreferrer';f.append(a)}
+  box.append(f);cards.append(box)
+ }
+ shown+=batch.length;get('more').hidden=shown>=hits.length
+}
+function render(){
+ tokens=q.value.trim().split(/\s+/).map(norm).filter(Boolean)
+ const totals={};hits=[];const joined=tokens.join('')
+ index.forEach(([title,body,arts],i)=>{
+  const d=data[i];if(direct.checked&&!d[10])return
+  if(!tokens.every(t=>body.includes(t)||arts.includes(t)))return
+  totals[d[1]]=(totals[d[1]]||0)+1;totals['전체']=(totals['전체']||0)+1
+  if(selected!=='전체'&&selected!==d[1])return
+  const score=joined? (norm(d[5])===joined||norm(d[8])===joined?100:title.includes(joined)?50:0)+tokens.filter(t=>title.includes(t)).length*5+tokens.filter(t=>arts.includes(t)).length:0
+  hits.push([i,score])
+ })
+ hits.sort((a,b)=>b[1]-a[1]);buttons.forEach((e,i)=>{e.setAttribute('aria-pressed',String(selected===labels[i]));e.lastChild.textContent=(totals[labels[i]]||0).toLocaleString()})
+ get('matches').textContent=hits.length?hits.length.toLocaleString()+'건'+(selected==='전체'&&!joined&&!direct.checked?' · 업무별 안내 24건 포함':''):'일치하는 자료가 없습니다. 검색어 또는 자료 유형을 바꿔 보세요.'
+ cards.replaceChildren();shown=0;more()
+}
+let timer;q.oninput=()=>{clearTimeout(timer);timer=setTimeout(render,110)}
+get('more').onclick=more;direct.onchange=()=>{selected=direct.checked?'법령':'전체';render()}
+get('reset').onclick=()=>{direct.checked=false;selected='전체';q.value='';render();q.focus()};render()
+</script></html>

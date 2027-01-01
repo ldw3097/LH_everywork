@@ -1,0 +1,151 @@
+{
+  "file": "LH_2024-2026_정보목록.zip",
+  "size": 331876661,
+  "sha256": "f81915a029c3e1a9483d4fbf53ade7695044dc419f688e6360b961fe744d948c",
+  "months": {
+    "2024-01": {
+      "records": 148751,
+      "original": 198
+    },
+    "2024-02": {
+      "records": 119443,
+      "original": 181
+    },
+    "2024-03": {
+      "records": 141323,
+      "original": 330
+    },
+    "2024-04": {
+      "records": 148424,
+      "original": 384
+    },
+    "2024-05": {
+      "records": 144885,
+      "original": 400
+    },
+    "2024-06": {
+      "records": 142994,
+      "original": 307
+    },
+    "2024-07": {
+      "records": 160423,
+      "original": 392
+    },
+    "2024-08": {
+      "records": 139434,
+      "original": 346
+    },
+    "2024-09": {
+      "records": 138126,
+      "original": 365
+    },
+    "2024-10": {
+      "records": 154760,
+      "original": 394
+    },
+    "2024-11": {
+      "records": 156850,
+      "original": 343
+    },
+    "2024-12": {
+      "records": 182733,
+      "original": 379
+    },
+    "2025-01": {
+      "records": 128832,
+      "original": 186
+    },
+    "2025-02": {
+      "records": 131005,
+      "original": 247
+    },
+    "2025-03": {
+      "records": 146878,
+      "original": 291
+    },
+    "2025-04": {
+      "records": 156622,
+      "original": 365
+    },
+    "2025-05": {
+      "records": 137199,
+      "original": 309
+    },
+    "2025-06": {
+      "records": 149942,
+      "original": 311
+    },
+    "2025-07": {
+      "records": 164060,
+      "original": 366
+    },
+    "2025-08": {
+      "records": 136146,
+      "original": 304
+    },
+    "2025-09": {
+      "records": 164193,
+      "original": 457
+    },
+    "2025-10": {
+      "records": 131360,
+      "original": 308
+    },
+    "2025-11": {
+      "records": 153504,
+      "original": 281
+    },
+    "2025-12": {
+      "records": 196653,
+      "original": 354
+    },
+    "2026-01": {
+      "records": 153403,
+      "original": 226
+    },
+    "2026-02": {
+      "records": 121373,
+      "original": 152
+    },
+    "2026-03": {
+      "records": 155982,
+      "original": 195
+    },
+    "2026-04": {
+      "records": 162125,
+      "original": 240
+    },
+    "2026-05": {
+      "records": 137222,
+      "original": 160
+    },
+    "2026-06": {
+      "records": 171448,
+      "original": 213
+    },
+    "2026-07": {
+      "records": 166064,
+      "original": 282
+    },
+    "2026-08": {
+      "records": 151029,
+      "original": 247
+    },
+    "2026-09": {
+      "records": 160030,
+      "original": 54
+    },
+    "2026-10": {
+      "records": 160450,
+      "original": 121
+    },
+    "2026-11": {
+      "records": 169229,
+      "original": 186
+    },
+    "2026-12": {
+      "records": 163900,
+      "original": 284
+    }
+  }
+}

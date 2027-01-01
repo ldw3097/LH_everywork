@@ -1,0 +1,4 @@
+﻿file	source_page_url	download_url	bytes	sha256
+lh-complex-20260810.csv	https://www.data.go.kr/data/15080989/fileData.do		1051082	66063191dac736ccc7e977c4aee4248504c605868fdcfa23a247f060cb51469e
+lh-construction-rental-20261209.csv	https://www.data.go.kr/data/15050700/fileData.do		3676976	7678240fcd2a6273796b88118974f6099bc7f29d1cab4b707316f89d00317630
+lh-lease-notices-20261224.json	https://www.data.go.kr/data/15058530/openapi.do	https://apis.data.go.kr/B552555/lhLeaseNoticeInfo1/lhLeaseNoticeInfo1	370804	0623a0fe509f3f196caaa9fe9b881d9a26582dd75f8df5165a6761c1394fb74c

@@ -1,0 +1,8 @@
+# Inside the existing intranet HTTPS virtual host. Preserve the original URI.
+location / {
+    proxy_pass http://127.0.0.1:8787;
+    proxy_set_header Host $http_host;
+    proxy_set_header Authorization $http_authorization;
+    proxy_set_header X-LH-Snapshot $http_x_lh_snapshot;
+    proxy_cache off;
+}

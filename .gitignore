@@ -1,0 +1,21 @@
+/target/
+/.build-tools/
+/web/pkg/
+/data-server/
+/dist/
+__pycache__/
+.DS_Store
+.env
+.env.*
+/readers.tsv
+/편집내역/
+
+# Keep source inventories and documentation, not the downloaded originals.
+/sources/lh-public/**
+!/sources/lh-public/**/
+!/sources/lh-public/**/*.md
+!/sources/lh-public/**/*.tsv
+
+# Local snapshots of earlier data releases.
+/design/data/배포/
+/design/data/이전-배포본/

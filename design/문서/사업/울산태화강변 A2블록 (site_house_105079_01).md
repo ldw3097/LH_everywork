@@ -1,0 +1,17 @@
+---
+id: "site_house_105079_01"
+type: "사업"
+title: "울산태화강변 A2블록"
+project_role: "대상"
+regions: ["울산광역시/중구"]
+project_type: "공공주택"
+evidence: {"공사현황": {"file": "sources/lh-public/business-expansion/lh-construction-page-006.html", "locator": "6쪽 목록 11행, 사업지구 코드 105079, 블록 코드 01"}}
+---
+
+# 울산태화강변 A2블록
+
+중구의 [울산태화강변 A2 공동주택 건설](doc:house_105079_01) 대상 블록이다. [^공사현황]
+
+## 각주
+
+[^공사현황]: 출처 — 한국토지주택공사, 「공사진행현황」. LH청약플러스 홈페이지 › 부동산맵 › 공사진행현황 6쪽 목록, 사업지구 코드 105079, 블록 코드 01.
